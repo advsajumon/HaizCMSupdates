@@ -1,8 +1,32 @@
-{
-    "LatestVersion":  "1.1.59",
-    "LatestClientVersion":  "1.1.27",
+﻿{
+    "LatestVersion":  "1.1.61",
+    "LatestClientVersion":  "1.1.29",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.61",
+                         "BuildNumber":  "2026.12.04.1161",
+                         "ReleaseDate":  "2026-12-04",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Server RDP Window Compositor, High-FPS Live Viewer, Hard Wi-Fi/BT Locks, Hardware Connect Bell \u0026 Server 2008 R2-2025 Multi-Server Sync",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Fixed blue fallback screen on disconnected RDP Windows Server sessions via Live Window Compositor"
+                                     ]
+                     },
+                     {
+                         "Version":  "1.1.60",
+                         "BuildNumber":  "2026.12.04.1160",
+                         "ReleaseDate":  "2026-12-04",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Server OS 2019/2022 Zero-Offline RDP \u0026 Universal All-Windows OTA Client Push",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Windows Server 2016/2019/2022/2025 Clients stay 100% online with Live Window Compositor when RDP windows close (WTSDisconnected)"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.59",
                          "BuildNumber":  "2026.12.04.1159",
@@ -68,7 +92,7 @@
                          "BuildNumber":  "2026.12.03.1154",
                          "ReleaseDate":  "2026-12-03",
                          "Channel":  "Enterprise Stable",
-                         "Title":  "4-Layer Native C++ Encrypted PE Host, IL Symbol Protection \u0026 Runtime Memory Lock",
+                         "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
                          "RelativePackagePath":  "haiz_updates/Haiz.Installer.exe",
                          "Changes":  [
@@ -80,7 +104,7 @@
                          "BuildNumber":  "2026.12.03.1153",
                          "ReleaseDate":  "2026-12-03",
                          "Channel":  "Enterprise Stable",
-                         "Title":  "4-Layer Native C++ Encrypted PE Host, IL Symbol Protection \u0026 Runtime Memory Lock",
+                         "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
                          "RelativePackagePath":  "haiz_updates/Haiz.Installer.exe",
                          "Changes":  [
@@ -224,11 +248,11 @@
                          "BuildNumber":  "2026.12.02.1141",
                          "ReleaseDate":  "2026-12-02",
                          "Channel":  "Enterprise Stable",
-                         "Title":  "License JSON IL Protection Fix, Smart Auto-Pilot AV \u0026 CLIENTS Matrix, CPU-Z Hardware Telemetry \u0026 Cross-Location Server Update Relay",
+                         "Title":  "License JSON Obfuscar Fix, Smart Auto-Pilot AV \u0026 CLIENTS Matrix, CPU-Z Hardware Telemetry \u0026 Cross-Location Server Update Relay",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
                          "RelativePackagePath":  "haiz_updates/Haiz.Installer.exe",
                          "Changes":  [
-                                         "Fixed license activation JSON deserialization failure under IL Protection trimming"
+                                         "Fixed license activation JSON deserialization failure under Obfuscar trimming"
                                      ]
                      },
                      {
@@ -284,7 +308,7 @@
                          "BuildNumber":  "2026.12.01.1136",
                          "ReleaseDate":  "2026-12-01",
                          "Channel":  "Enterprise Stable",
-                         "Title":  "4-Layer Native C++ Encrypted PE Host, IL Symbol Protection \u0026 Runtime Memory Lock",
+                         "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
                          "RelativePackagePath":  "haiz_updates/Haiz.Installer.exe",
                          "Changes":  [
@@ -296,7 +320,7 @@
                          "BuildNumber":  "2026.11.30.1135",
                          "ReleaseDate":  "2026-11-30",
                          "Channel":  "Enterprise Stable",
-                         "Title":  "4-Layer Native C++ Encrypted PE Host, IL Symbol Protection \u0026 Runtime Memory Lock",
+                         "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
                          "RelativePackagePath":  "haiz_updates/Haiz.Installer.exe",
                          "Changes":  [
@@ -344,7 +368,7 @@
                          "BuildNumber":  "2026.11.30.1131",
                          "ReleaseDate":  "2026-11-30",
                          "Channel":  "Enterprise Stable",
-                         "Title":  "4-Layer Native C++ Encrypted PE Host, IL Symbol Protection \u0026 Runtime Memory Lock",
+                         "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
                          "RelativePackagePath":  "haiz_updates/Haiz.Installer.exe",
                          "Changes":  [

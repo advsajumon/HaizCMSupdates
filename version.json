@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.60",
-    "client_version":  "1.1.28",
-    "release_date":  "2026-12-04 13:36",
+    "version":  "1.1.61",
+    "client_version":  "1.1.29",
+    "release_date":  "2026-12-04 14:48",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "3d77fcfe9b908e21040cc726a71b779fd5888721cfc771d315c9770e87a56bf6",
-    "file_size":  45693080,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS42MCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDQgMTM6MzYiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjNkNzdmY2ZlOWI5MDhlMjEwNDBjYzcyNmE3MWI3NzlmZDU4ODg3MjFjZmM3NzFkMzE1Yzk3NzBlODdhNTZiZjYiLCJmaWxlX3NpemUiOjQ1NjkzMDgwfQ.SyK28Bhos7PTqbZD44TrP8hw4dKoQKcV0jPZJv7QTWQNnrsTM7QqiS8DjcB46vZY3dal-ob9-rhQ6ZoC5kRcDg",
-    "release_notes":  "- Windows Server 2016/2019/2022/2025 Clients stay 100% online with Live Window Compositor when RDP windows close (WTSDisconnected)"
+    "sha256":  "0dc513e380b2b1963b999e0a569c9440b760abe2fbd79706fcb5c4e24fd0ceb2",
+    "file_size":  45729432,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS42MSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDQgMTQ6NDgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjBkYzUxM2UzODBiMmIxOTYzYjk5OWUwYTU2OWM5NDQwYjc2MGFiZTJmYmQ3OTcwNmZjYjVjNGUyNGZkMGNlYjIiLCJmaWxlX3NpemUiOjQ1NzI5NDMyfQ.HbrhQY3gR6XlQPsjIMKrMZUcPVmITL5qqRBa7OEaZ1H90uYbod7JFsVmYkGWz49o7si6qjn9ZblEudtP0H4YBg",
+    "release_notes":  "- Fixed blue fallback screen on disconnected RDP Windows Server sessions via Live Window Compositor"
 }
