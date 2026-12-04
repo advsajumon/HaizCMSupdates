@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.59",
-    "client_version":  "1.1.27",
-    "release_date":  "2026-12-04 12:42",
+    "version":  "1.1.60",
+    "client_version":  "1.1.28",
+    "release_date":  "2026-12-04 13:36",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "66142cb407d00c5b1991aa860a6d0ac215303881889f908a75127f4a5447983a",
-    "file_size":  45684376,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS41OSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDQgMTI6NDIiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjY2MTQyY2I0MDdkMDBjNWIxOTkxYWE4NjBhNmQwYWMyMTUzMDM4ODE4ODlmOTA4YTc1MTI3ZjRhNTQ0Nzk4M2EiLCJmaWxlX3NpemUiOjQ1Njg0Mzc2fQ.Rt3rbrkFqbDlV68FoIGoX1dki6KJPT9Dk6lGcd5l3-2a8n7zhYEfy88UEUKFj3EYnGeQUsdr0c6IDndUW3ifDQ",
-    "release_notes":  "- Deliver signed Haiz.LegacySetup.exe OTA updates to Windows 7 and Windows 8.1 (-legacy) clients via IP Scanner and Auto-Sync without manual setup"
+    "sha256":  "3d77fcfe9b908e21040cc726a71b779fd5888721cfc771d315c9770e87a56bf6",
+    "file_size":  45693080,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS42MCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDQgMTM6MzYiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjNkNzdmY2ZlOWI5MDhlMjEwNDBjYzcyNmE3MWI3NzlmZDU4ODg3MjFjZmM3NzFkMzE1Yzk3NzBlODdhNTZiZjYiLCJmaWxlX3NpemUiOjQ1NjkzMDgwfQ.SyK28Bhos7PTqbZD44TrP8hw4dKoQKcV0jPZJv7QTWQNnrsTM7QqiS8DjcB46vZY3dal-ob9-rhQ6ZoC5kRcDg",
+    "release_notes":  "- Windows Server 2016/2019/2022/2025 Clients stay 100% online with Live Window Compositor when RDP windows close (WTSDisconnected)"
 }
