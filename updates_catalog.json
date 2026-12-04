@@ -1,8 +1,20 @@
 {
-    "LatestVersion":  "1.1.58",
-    "LatestClientVersion":  "1.1.26",
+    "LatestVersion":  "1.1.59",
+    "LatestClientVersion":  "1.1.27",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.59",
+                         "BuildNumber":  "2026.12.04.1159",
+                         "ReleaseDate":  "2026-12-04",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Legacy Win7/8.1 Client OTA, AV Build Cache Filter, User \u0026 Device Right-Click Controls",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Deliver signed Haiz.LegacySetup.exe OTA updates to Windows 7 and Windows 8.1 (-legacy) clients via IP Scanner and Auto-Sync without manual setup"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.58",
                          "BuildNumber":  "2026.12.04.1158",

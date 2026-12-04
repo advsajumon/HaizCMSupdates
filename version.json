@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.58",
-    "client_version":  "1.1.26",
-    "release_date":  "2026-12-04 11:43",
+    "version":  "1.1.59",
+    "client_version":  "1.1.27",
+    "release_date":  "2026-12-04 12:42",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "b54c08893e4262125bdd541e367ab33fdffa3b9c3b441025563c7e982c4b5c59",
-    "file_size":  45614232,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS41OCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDQgMTE6NDMiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImI1NGMwODg5M2U0MjYyMTI1YmRkNTQxZTM2N2FiMzNmZGZmYTNiOWMzYjQ0MTAyNTU2M2M3ZTk4MmM0YjVjNTkiLCJmaWxlX3NpemUiOjQ1NjE0MjMyfQ.O81wrd-UkVXYgWUERvILA9Q4YncZ90uy8GnlrVTQgVurGVbimpF7XAWpBVw5dD2hqiBIsoaJOwQPIFHgC_-rBA",
-    "release_notes":  "- Configure UpdateService, VersionInfo, UpdateCenterForm, and catalog metadata to pull signed updates from public advsajumon/HaizCMSupdates repository"
+    "sha256":  "66142cb407d00c5b1991aa860a6d0ac215303881889f908a75127f4a5447983a",
+    "file_size":  45684376,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS41OSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDQgMTI6NDIiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjY2MTQyY2I0MDdkMDBjNWIxOTkxYWE4NjBhNmQwYWMyMTUzMDM4ODE4ODlmOTA4YTc1MTI3ZjRhNTQ0Nzk4M2EiLCJmaWxlX3NpemUiOjQ1Njg0Mzc2fQ.Rt3rbrkFqbDlV68FoIGoX1dki6KJPT9Dk6lGcd5l3-2a8n7zhYEfy88UEUKFj3EYnGeQUsdr0c6IDndUW3ifDQ",
+    "release_notes":  "- Deliver signed Haiz.LegacySetup.exe OTA updates to Windows 7 and Windows 8.1 (-legacy) clients via IP Scanner and Auto-Sync without manual setup"
 }
