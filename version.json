@@ -1,0 +1,11 @@
+{
+    "version":  "1.1.58",
+    "client_version":  "1.1.26",
+    "release_date":  "2026-12-04 11:43",
+    "channel":  "Official Enterprise Stable",
+    "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+    "sha256":  "b54c08893e4262125bdd541e367ab33fdffa3b9c3b441025563c7e982c4b5c59",
+    "file_size":  45614232,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS41OCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDQgMTE6NDMiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImI1NGMwODg5M2U0MjYyMTI1YmRkNTQxZTM2N2FiMzNmZGZmYTNiOWMzYjQ0MTAyNTU2M2M3ZTk4MmM0YjVjNTkiLCJmaWxlX3NpemUiOjQ1NjE0MjMyfQ.O81wrd-UkVXYgWUERvILA9Q4YncZ90uy8GnlrVTQgVurGVbimpF7XAWpBVw5dD2hqiBIsoaJOwQPIFHgC_-rBA",
+    "release_notes":  "- Configure UpdateService, VersionInfo, UpdateCenterForm, and catalog metadata to pull signed updates from public advsajumon/HaizCMSupdates repository"
+}
