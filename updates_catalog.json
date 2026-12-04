@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.62",
-    "LatestClientVersion":  "1.1.30",
+    "LatestVersion":  "1.1.63",
+    "LatestClientVersion":  "1.1.31",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.63",
+                         "BuildNumber":  "2026.12.04.1163",
+                         "ReleaseDate":  "2026-12-04",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Haiz Studio Light Update \u0026 License UI, Fleet Backup \u0026 Offline Reason Logs",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Unified Software Update Center, Changelog Viewer, Activation \u0026 Software Registration dialogs to the Haiz Studio Light theme."
+                                     ]
+                     },
                      {
                          "Version":  "1.1.62",
                          "BuildNumber":  "2026.12.04.1162",

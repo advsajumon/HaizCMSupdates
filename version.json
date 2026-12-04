@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.62",
-    "client_version":  "1.1.30",
-    "release_date":  "2026-12-04 15:22",
+    "version":  "1.1.63",
+    "client_version":  "1.1.31",
+    "release_date":  "2026-12-04 16:10",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "f06bb5a4bb8e35b62b1fbee006e7d64d1beb5dc9682c8383b35d86a7e209d68f",
-    "file_size":  45800088,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS42MiIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDQgMTU6MjIiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImYwNmJiNWE0YmI4ZTM1YjYyYjFmYmVlMDA2ZTdkNjRkMWJlYjVkYzk2ODJjODM4M2IzNWQ4NmE3ZTIwOWQ2OGYiLCJmaWxlX3NpemUiOjQ1ODAwMDg4fQ.12yXE4Q5dvDoh5upMP9-yIcV6ucyS1nsQNbqdqxpgifmPWrqiyxbep_M-sg2k5hNqB91Hd21K6dqzjODgTaBDA",
-    "release_notes":  "- Restricted Hardware Connect Bell strictly to newly plugged external USB devices (excluding onboard \u0026 existing devices)"
+    "sha256":  "2477c20e2d579198bc2ac6974ea86a7b5ec83a50c17a5ec1a38f1582e4befbcb",
+    "file_size":  45826200,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS42MyIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDQgMTY6MTAiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjI0NzdjMjBlMmQ1NzkxOThiYzJhYzY5NzRlYTg2YTdiNWVjODNhNTBjMTdhNWVjMWEzOGYxNTgyZTRiZWZiY2IiLCJmaWxlX3NpemUiOjQ1ODI2MjAwfQ.A5Ja3CbXUUTRgO_GFwhUcUGPFbdLvwSdLBBIxdsDl6wW5omRXNBVBzz9Uy1YnSgsPKQ2hktZpHzw_zigfPRsAg",
+    "release_notes":  "- Unified Software Update Center, Changelog Viewer, Activation \u0026 Software Registration dialogs to the Haiz Studio Light theme."
 }
