@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.63",
-    "client_version":  "1.1.31",
-    "release_date":  "2026-12-04 16:10",
+    "version":  "1.1.64",
+    "client_version":  "1.1.32",
+    "release_date":  "2026-12-04 16:44",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "2477c20e2d579198bc2ac6974ea86a7b5ec83a50c17a5ec1a38f1582e4befbcb",
-    "file_size":  45826200,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS42MyIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDQgMTY6MTAiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjI0NzdjMjBlMmQ1NzkxOThiYzJhYzY5NzRlYTg2YTdiNWVjODNhNTBjMTdhNWVjMWEzOGYxNTgyZTRiZWZiY2IiLCJmaWxlX3NpemUiOjQ1ODI2MjAwfQ.A5Ja3CbXUUTRgO_GFwhUcUGPFbdLvwSdLBBIxdsDl6wW5omRXNBVBzz9Uy1YnSgsPKQ2hktZpHzw_zigfPRsAg",
-    "release_notes":  "- Unified Software Update Center, Changelog Viewer, Activation \u0026 Software Registration dialogs to the Haiz Studio Light theme."
+    "sha256":  "db6b88421065afc4b56db2fe7eba6edce9b9805632eb94b5c5ca0f7e585c3679",
+    "file_size":  45836440,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS42NCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDQgMTY6NDQiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImRiNmI4ODQyMTA2NWFmYzRiNTZkYjJmZTdlYmE2ZWRjZTliOTgwNTYzMmViOTRiNWM1Y2EwZjdlNTg1YzM2NzkiLCJmaWxlX3NpemUiOjQ1ODM2NDQwfQ.0-rTSReDcYOmwxGSS6FxWK3cu9sQlGJ1FFsoud5jvTk1Gvs0gvE4w53y_NlzwJR2VGMOrdm19xCYEU1MiiQLDg",
+    "release_notes":  "- Fixed HaizAV PDF dropper false-positive on benign binary/image streams while preserving real exploit detection"
 }

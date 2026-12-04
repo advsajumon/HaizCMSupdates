@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.63",
-    "LatestClientVersion":  "1.1.31",
+    "LatestVersion":  "1.1.64",
+    "LatestClientVersion":  "1.1.32",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.64",
+                         "BuildNumber":  "2026.12.04.1164",
+                         "ReleaseDate":  "2026-12-04",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "PDF False-Positive Fix, Apple Glass Security Toast, Strict Manual Add Gate \u0026 New Client Alerts",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Fixed HaizAV PDF dropper false-positive on benign binary/image streams while preserving real exploit detection"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.63",
                          "BuildNumber":  "2026.12.04.1163",
