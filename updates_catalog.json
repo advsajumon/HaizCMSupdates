@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.61",
-    "LatestClientVersion":  "1.1.29",
+    "LatestVersion":  "1.1.62",
+    "LatestClientVersion":  "1.1.30",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.62",
+                         "BuildNumber":  "2026.12.04.1162",
+                         "ReleaseDate":  "2026-12-04",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Server Console Logon Handoff, Ctrl+Alt+Del SAS, Zero-Flicker Users UI, Brand App Icons \u0026 Anti-Downgrade",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Restricted Hardware Connect Bell strictly to newly plugged external USB devices (excluding onboard \u0026 existing devices)"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.61",
                          "BuildNumber":  "2026.12.04.1161",

@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.61",
-    "client_version":  "1.1.29",
-    "release_date":  "2026-12-04 14:48",
+    "version":  "1.1.62",
+    "client_version":  "1.1.30",
+    "release_date":  "2026-12-04 15:22",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "0dc513e380b2b1963b999e0a569c9440b760abe2fbd79706fcb5c4e24fd0ceb2",
-    "file_size":  45729432,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS42MSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDQgMTQ6NDgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjBkYzUxM2UzODBiMmIxOTYzYjk5OWUwYTU2OWM5NDQwYjc2MGFiZTJmYmQ3OTcwNmZjYjVjNGUyNGZkMGNlYjIiLCJmaWxlX3NpemUiOjQ1NzI5NDMyfQ.HbrhQY3gR6XlQPsjIMKrMZUcPVmITL5qqRBa7OEaZ1H90uYbod7JFsVmYkGWz49o7si6qjn9ZblEudtP0H4YBg",
-    "release_notes":  "- Fixed blue fallback screen on disconnected RDP Windows Server sessions via Live Window Compositor"
+    "sha256":  "f06bb5a4bb8e35b62b1fbee006e7d64d1beb5dc9682c8383b35d86a7e209d68f",
+    "file_size":  45800088,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS42MiIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDQgMTU6MjIiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImYwNmJiNWE0YmI4ZTM1YjYyYjFmYmVlMDA2ZTdkNjRkMWJlYjVkYzk2ODJjODM4M2IzNWQ4NmE3ZTIwOWQ2OGYiLCJmaWxlX3NpemUiOjQ1ODAwMDg4fQ.12yXE4Q5dvDoh5upMP9-yIcV6ucyS1nsQNbqdqxpgifmPWrqiyxbep_M-sg2k5hNqB91Hd21K6dqzjODgTaBDA",
+    "release_notes":  "- Restricted Hardware Connect Bell strictly to newly plugged external USB devices (excluding onboard \u0026 existing devices)"
 }
