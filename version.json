@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.64",
-    "client_version":  "1.1.32",
-    "release_date":  "2026-12-04 16:44",
+    "version":  "1.1.65",
+    "client_version":  "1.1.33",
+    "release_date":  "2026-12-05 10:28",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "db6b88421065afc4b56db2fe7eba6edce9b9805632eb94b5c5ca0f7e585c3679",
-    "file_size":  45836440,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS42NCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDQgMTY6NDQiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImRiNmI4ODQyMTA2NWFmYzRiNTZkYjJmZTdlYmE2ZWRjZTliOTgwNTYzMmViOTRiNWM1Y2EwZjdlNTg1YzM2NzkiLCJmaWxlX3NpemUiOjQ1ODM2NDQwfQ.0-rTSReDcYOmwxGSS6FxWK3cu9sQlGJ1FFsoud5jvTk1Gvs0gvE4w53y_NlzwJR2VGMOrdm19xCYEU1MiiQLDg",
-    "release_notes":  "- Fixed HaizAV PDF dropper false-positive on benign binary/image streams while preserving real exploit detection"
+    "sha256":  "668b2f5251a7148edbda2d7bdbf3995f975be4841d3a51460d5d5e25be524a55",
+    "file_size":  46326424,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS42NSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDUgMTA6MjgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjY2OGIyZjUyNTFhNzE0OGVkYmRhMmQ3YmRiZjM5OTVmOTc1YmU0ODQxZDNhNTE0NjBkNWQ1ZTI1YmU1MjRhNTUiLCJmaWxlX3NpemUiOjQ2MzI2NDI0fQ.eC8b0Mq5fA9a4sya0NskUPyrEOGpmh-UQBE3bcEayHzndqySXzXKVtROuq5ZjJYncxCAHD14U-xiDnCkWwq5Cg",
+    "release_notes":  "- Removed client-side Lock/Blank unlock shortcut hints and added strict server-only low-level keyboard escape guard"
 }
