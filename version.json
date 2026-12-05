@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.65",
-    "client_version":  "1.1.33",
-    "release_date":  "2026-12-05 10:28",
+    "version":  "1.1.66",
+    "client_version":  "1.1.34",
+    "release_date":  "2026-12-05 12:40",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "668b2f5251a7148edbda2d7bdbf3995f975be4841d3a51460d5d5e25be524a55",
-    "file_size":  46326424,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS42NSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDUgMTA6MjgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjY2OGIyZjUyNTFhNzE0OGVkYmRhMmQ3YmRiZjM5OTVmOTc1YmU0ODQxZDNhNTE0NjBkNWQ1ZTI1YmU1MjRhNTUiLCJmaWxlX3NpemUiOjQ2MzI2NDI0fQ.eC8b0Mq5fA9a4sya0NskUPyrEOGpmh-UQBE3bcEayHzndqySXzXKVtROuq5ZjJYncxCAHD14U-xiDnCkWwq5Cg",
-    "release_notes":  "- Removed client-side Lock/Blank unlock shortcut hints and added strict server-only low-level keyboard escape guard"
+    "sha256":  "0e97d38911e35d7d61f115d1ea8cd6674c34dc080000962f8a02ba5cfd8d82c7",
+    "file_size":  46426264,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS42NiIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDUgMTI6NDAiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjBlOTdkMzg5MTFlMzVkN2Q2MWYxMTVkMWVhOGNkNjY3NGMzNGRjMDgwMDAwOTYyZjhhMDJiYTVjZmQ4ZDgyYzciLCJmaWxlX3NpemUiOjQ2NDI2MjY0fQ.FkGDeFJmHyIOMBB136TJrpGv3ZKo9vKrNJCrLt6S_ZxvwBLqIBqgYCIOnUdm-PWSCo2ipCKAHiqaUJQajrQYCg",
+    "release_notes":  "- Fixed duplicate Task Manager Startup entries, multi-instance Client processes via strict per-role Mutexes \u0026 duplicate Control Panel Programs and Features entries"
 }
