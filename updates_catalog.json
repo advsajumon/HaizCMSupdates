@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.67",
-    "LatestClientVersion":  "1.1.35",
+    "LatestVersion":  "1.1.68",
+    "LatestClientVersion":  "1.1.36",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.68",
+                         "BuildNumber":  "2026.12.05.1168",
+                         "ReleaseDate":  "2026-12-05",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Modernized Apple-Style Gradient Icons \u0026 Strict Windows Control Panel Network Adapter Filtering",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Upgraded brand logo, navigation glyphs, toolbar/menu icons, File Explorer, Device Manager, Devices \u0026 Printers cards, and Network Adapter badges to Apple macOS Sonoma style supersampled gradient \u0026 glass squircle icons."
+                                     ]
+                     },
                      {
                          "Version":  "1.1.67",
                          "BuildNumber":  "2026.12.05.1167",
