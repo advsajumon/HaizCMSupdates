@@ -1,8 +1,44 @@
 ﻿{
-    "LatestVersion":  "1.1.64",
-    "LatestClientVersion":  "1.1.32",
+    "LatestVersion":  "1.1.67",
+    "LatestClientVersion":  "1.1.35",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.67",
+                         "BuildNumber":  "2026.12.05.1167",
+                         "ReleaseDate":  "2026-12-05",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Unlimited Streaming File Transfers, Network Connections IPv4 Editor, Device Driver Wizard \u0026 Zero-Flicker Activity View",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Removed 32 MB upload/download cap: streams any file of any size sequentially in 1 MB chunks with live percentage progress."
+                                     ]
+                     },
+                     {
+                         "Version":  "1.1.66",
+                         "BuildNumber":  "2026.12.05.1166",
+                         "ReleaseDate":  "2026-12-05",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Windows Server Console Session Persistence, Startup/Uninstall Hygiene \u0026 Classic Win7/8 Remote Control Suite",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Fixed duplicate Task Manager Startup entries, multi-instance Client processes via strict per-role Mutexes \u0026 duplicate Control Panel Programs and Features entries"
+                                     ]
+                     },
+                     {
+                         "Version":  "1.1.65",
+                         "BuildNumber":  "2026.12.05.1165",
+                         "ReleaseDate":  "2026-12-05",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "v1.1.65 Enterprise Reliability: Strict Server Lock, Error \u0026 Fix Engine (0..15841), White Screen \u0026 Freeze Fix, Bluetooth Unblock \u0026 Modern System Control UI",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Removed client-side Lock/Blank unlock shortcut hints and added strict server-only low-level keyboard escape guard"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.64",
                          "BuildNumber":  "2026.12.04.1164",
