@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.74",
-    "LatestClientVersion":  "1.1.41",
+    "LatestVersion":  "1.1.75",
+    "LatestClientVersion":  "1.1.42",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.75",
+                         "BuildNumber":  "2026.12.07.1175",
+                         "ReleaseDate":  "2026-12-07",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "v1.1.75: Win7/8/8.1 Full Stealth Background Parity (Zero Desktop Shortcut/Tray) \u0026 Client Control Panel Hygiene",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Windows 7/8/8.1 Client Agent (Haiz.LegacyClient.exe) now matches Windows 10/11 stealth mode: zero Desktop/Start Menu Client shortcuts, zero System Tray icon, and hidden background execution visible only in Task Manager"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.74",
                          "BuildNumber":  "2026.12.07.1174",

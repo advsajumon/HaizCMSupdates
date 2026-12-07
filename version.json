@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.74",
-    "client_version":  "1.1.41",
-    "release_date":  "2026-12-07 13:02",
+    "version":  "1.1.75",
+    "client_version":  "1.1.42",
+    "release_date":  "2026-12-07 13:27",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "081d74d4ebb1afe6c69f414070547524d86d2fe492b0b3356a1606d9e529a259",
-    "file_size":  46753432,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43NCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDcgMTM6MDIiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjA4MWQ3NGQ0ZWJiMWFmZTZjNjlmNDE0MDcwNTQ3NTI0ZDg2ZDJmZTQ5MmIwYjMzNTZhMTYwNmQ5ZTUyOWEyNTkiLCJmaWxlX3NpemUiOjQ2NzUzNDMyfQ.xT73B6w54SNo1yRyp4kFHAAItc8iw2qPhXCb5lB_7AEXU5dWULuNauclrpWwCvcp5cjkKXIMmyhL9Hm1TrSGCA",
-    "release_notes":  "- Added HaizLegacyGuard LocalSystem service, --winlogon live LogonUI capture, SendSAS Ctrl+Alt+Del, and automatic RDP-close/lock handoff back to Windows 7/8 Login Screen."
+    "sha256":  "026f7b365bc9d4a3d4ad727b5716f685ce5ff0504167eb8a167889ac66a3da8e",
+    "file_size":  46758040,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43NSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDcgMTM6MjciLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjAyNmY3YjM2NWJjOWQ0YTNkNGFkNzI3YjU3MTZmNjg1Y2U1ZmYwNTA0MTY3ZWI4YTE2Nzg4OWFjNjZhM2RhOGUiLCJmaWxlX3NpemUiOjQ2NzU4MDQwfQ.m1BhG2l6myK4wp_ocuVvx_nsAbG9XxeV0tEGMe1l7TsznFcHmc91RlzGj10kEYJgkpSpxxH0CImQocYsD4ZpDw",
+    "release_notes":  "- Windows 7/8/8.1 Client Agent (Haiz.LegacyClient.exe) now matches Windows 10/11 stealth mode: zero Desktop/Start Menu Client shortcuts, zero System Tray icon, and hidden background execution visible only in Task Manager"
 }
