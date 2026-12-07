@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.77",
-    "LatestClientVersion":  "1.1.44",
+    "LatestVersion":  "1.1.78",
+    "LatestClientVersion":  "1.1.45",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.78",
+                         "BuildNumber":  "2026.12.07.1178",
+                         "ReleaseDate":  "2026-12-07",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "v1.1.78: Left Sidebar Group Dropdown \u0026 Strict Server-Host Client Block",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Moved Workstation Group \u0026 Sub-Group filter into compact Left Sidebar dropdown between Search and All/Online/Offline filters"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.77",
                          "BuildNumber":  "2026.12.07.1177",

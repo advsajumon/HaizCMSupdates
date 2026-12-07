@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.77",
-    "client_version":  "1.1.44",
-    "release_date":  "2026-12-07 16:29",
+    "version":  "1.1.78",
+    "client_version":  "1.1.45",
+    "release_date":  "2026-12-07 16:58",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "edf8b911f89ee695d10eaff1fac34aa40195bee3fef3fb161bf914550a405700",
-    "file_size":  47136920,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43NyIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDcgMTY6MjkiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImVkZjhiOTExZjg5ZWU2OTVkMTBlYWZmMWZhYzM0YWE0MDE5NWJlZTNmZWYzZmIxNjFiZjkxNDU1MGE0MDU3MDAiLCJmaWxlX3NpemUiOjQ3MTM2OTIwfQ.Jnl8QGOaeDaEhqILrvUkAPMunAapARXAmm4iPwAUPy6ozSMn-2htyQmDUbRgX0Kfpm1IgTik-BjQCQrdkbSDDA",
-    "release_notes":  "- Eliminated severe lag across Windows XP/7/8/8.1 with 1ms multimedia timer, LockBits frame-hash skip, non-blocking ThreadPool command dispatch \u0026 instant wake events"
+    "sha256":  "1cd41f415ab316dc309a6242474a5c3d7bd0f873bd5a4a41353ffe69167703cc",
+    "file_size":  47142040,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43OCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDcgMTY6NTgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjFjZDQxZjQxNWFiMzE2ZGMzMDlhNjI0MjQ3NGE1YzNkN2JkMGY4NzNiZDVhNGE0MTM1M2ZmZTY5MTY3NzAzY2MiLCJmaWxlX3NpemUiOjQ3MTQyMDQwfQ.bVu7HLLqC4q9gz69QM5IHvjQZsjE3ATMle8MvgrJMcphi6N7fRhpCrsA9aH6mv_6Ljmezmf-niAVOMshrO28CA",
+    "release_notes":  "- Moved Workstation Group \u0026 Sub-Group filter into compact Left Sidebar dropdown between Search and All/Online/Offline filters"
 }
