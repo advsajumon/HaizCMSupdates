@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.75",
-    "LatestClientVersion":  "1.1.42",
+    "LatestVersion":  "1.1.76",
+    "LatestClientVersion":  "1.1.43",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.76",
+                         "BuildNumber":  "2026.12.07.1176",
+                         "ReleaseDate":  "2026-12-07",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "v1.1.76: Main Group \u0026 Sub-Group Hierarchy, Home Wall Groups, Wall Context Menu, IP Gateway/Internet \u0026 Zero-Flicker UI",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Added Main Group and nested Sub-Group hierarchy in Left Workstation Directory and Home Page Group Ribbon + live tile badges"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.75",
                          "BuildNumber":  "2026.12.07.1175",

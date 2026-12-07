@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.75",
-    "client_version":  "1.1.42",
-    "release_date":  "2026-12-07 13:27",
+    "version":  "1.1.76",
+    "client_version":  "1.1.43",
+    "release_date":  "2026-12-07 14:53",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "026f7b365bc9d4a3d4ad727b5716f685ce5ff0504167eb8a167889ac66a3da8e",
-    "file_size":  46758040,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43NSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDcgMTM6MjciLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjAyNmY3YjM2NWJjOWQ0YTNkNGFkNzI3YjU3MTZmNjg1Y2U1ZmYwNTA0MTY3ZWI4YTE2Nzg4OWFjNjZhM2RhOGUiLCJmaWxlX3NpemUiOjQ2NzU4MDQwfQ.m1BhG2l6myK4wp_ocuVvx_nsAbG9XxeV0tEGMe1l7TsznFcHmc91RlzGj10kEYJgkpSpxxH0CImQocYsD4ZpDw",
-    "release_notes":  "- Windows 7/8/8.1 Client Agent (Haiz.LegacyClient.exe) now matches Windows 10/11 stealth mode: zero Desktop/Start Menu Client shortcuts, zero System Tray icon, and hidden background execution visible only in Task Manager"
+    "sha256":  "05dc5e995ec8296a8bbb73820895f85c1cea19274451d2d8479738c4430d4610",
+    "file_size":  46776984,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43NiIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDcgMTQ6NTMiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjA1ZGM1ZTk5NWVjODI5NmE4YmJiNzM4MjA4OTVmODVjMWNlYTE5Mjc0NDUxZDJkODQ3OTczOGM0NDMwZDQ2MTAiLCJmaWxlX3NpemUiOjQ2Nzc2OTg0fQ.5Exht3BUTGnoNrW6TyZY4nLkAmM6JfmgIyUlOBqxJtzDlD1Jq-S1IiCVVQf85eJBjM_s-v_PNwkCx67dS_ujBg",
+    "release_notes":  "- Added Main Group and nested Sub-Group hierarchy across Left Sidebar, Home Page Group Ribbon, Tile group badges, and move/create/rename/delete dialogs."
 }
