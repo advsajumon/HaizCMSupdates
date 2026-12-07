@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.71",
+    "version":  "1.1.72",
     "client_version":  "1.1.39",
-    "release_date":  "2026-12-07 10:08",
+    "release_date":  "2026-12-07 10:47",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "259eaad02383b9562006447447891777b73078580256251cbb2014853ea4c496",
-    "file_size":  46671512,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43MSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDcgMTA6MDgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjI1OWVhYWQwMjM4M2I5NTYyMDA2NDQ3NDQ3ODkxNzc3YjczMDc4NTgwMjU2MjUxY2JiMjAxNDg1M2VhNGM0OTYiLCJmaWxlX3NpemUiOjQ2NjcxNTEyfQ.wOUGsSA5orFSVwVA4pWWMHHINhXzdMTTFR1mu1a7LLH_MSHvIyFhsOifvX9a1BnWgKImTpRJcEc-iGyya45dCw",
-    "release_notes":  "- Apple-inspired colorful gradient squircle icons and responsive spacing across top navigation"
+    "sha256":  "33fc604f20f1edc5c4ab5f51d1257b05d67ea74ed9f6acfbd932e584e205d2a9",
+    "file_size":  46672536,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43MiIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDcgMTA6NDciLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjMzZmM2MDRmMjBmMWVkYzVjNGFiNWY1MWQxMjU3YjA1ZDY3ZWE3NGVkOWY2YWNmYmQ5MzJlNTg0ZTIwNWQyYTkiLCJmaWxlX3NpemUiOjQ2NjcyNTM2fQ.NFsQxzC1zpsR_-qAG0yBKMFqrtAu2kEmI31BYQn2MJ2efWs7To6x6mTd4r51Mecidxm6TKKPqdPz1mKUbyqvAg",
+    "release_notes":  "- Completely original Haiz Storage Studio Bento interface with Connected Drives cards, segmented allocation bars, interactive volume matrix, and gradient execution sheet"
 }

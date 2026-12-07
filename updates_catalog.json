@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.71",
+    "LatestVersion":  "1.1.72",
     "LatestClientVersion":  "1.1.39",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.72",
+                         "BuildNumber":  "2026.12.07.1172",
+                         "ReleaseDate":  "2026-12-07",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Haiz Storage Studio Bento Redesign and False Update Badge Fix",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Completely original Haiz Storage Studio Bento interface with Connected Drives cards, segmented allocation bars, interactive volume matrix, and gradient execution sheet"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.71",
                          "BuildNumber":  "2026.12.07.1171",
