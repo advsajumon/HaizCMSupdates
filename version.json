@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.70",
-    "client_version":  "1.1.38",
-    "release_date":  "2026-12-05 16:32",
+    "version":  "1.1.71",
+    "client_version":  "1.1.39",
+    "release_date":  "2026-12-07 10:08",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "c1d82d1426a25f49bf1e3245f9b4cb9379229d941c4218420be1e321d8c65411",
-    "file_size":  46578840,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43MCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDUgMTY6MzIiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImMxZDgyZDE0MjZhMjVmNDliZjFlMzI0NWY5YjRjYjkzNzkyMjlkOTQxYzQyMTg0MjBiZTFlMzIxZDhjNjU0MTEiLCJmaWxlX3NpemUiOjQ2NTc4ODQwfQ.Ics2A-CkJpt26FeyPkBqiuDDlMv9-5lsi8-CwwnyDgi2giuQi5vFADSgdOENFugsLO9TJE8NGPC8_od9mX__Aw",
-    "release_notes":  "- Filtered virtual/Hyper-V/vEthernet/Kernel-Debugger/Bluetooth/cloned adapters and deduplicated Ethernet cards in Task Manager Performance view on both Client collector and Server UI"
+    "sha256":  "259eaad02383b9562006447447891777b73078580256251cbb2014853ea4c496",
+    "file_size":  46671512,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43MSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDcgMTA6MDgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjI1OWVhYWQwMjM4M2I5NTYyMDA2NDQ3NDQ3ODkxNzc3YjczMDc4NTgwMjU2MjUxY2JiMjAxNDg1M2VhNGM0OTYiLCJmaWxlX3NpemUiOjQ2NjcxNTEyfQ.wOUGsSA5orFSVwVA4pWWMHHINhXzdMTTFR1mu1a7LLH_MSHvIyFhsOifvX9a1BnWgKImTpRJcEc-iGyya45dCw",
+    "release_notes":  "- Apple-inspired colorful gradient squircle icons and responsive spacing across top navigation"
 }

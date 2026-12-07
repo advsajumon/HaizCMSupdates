@@ -1,8 +1,44 @@
 ﻿{
-    "LatestVersion":  "1.1.68",
-    "LatestClientVersion":  "1.1.36",
+    "LatestVersion":  "1.1.71",
+    "LatestClientVersion":  "1.1.39",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.71",
+                         "BuildNumber":  "2026.12.07.1171",
+                         "ReleaseDate":  "2026-12-07",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Colorful Top Navigation, Smart Floating Chat and Remote Disk Management Suite",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Apple-inspired colorful gradient squircle icons and responsive spacing across top navigation"
+                                     ]
+                     },
+                     {
+                         "Version":  "1.1.70",
+                         "BuildNumber":  "2026.12.05.1170",
+                         "ReleaseDate":  "2026-12-05",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Task Manager Performance Physical NIC Filter \u0026 Duplicate Ethernet Cleanup",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Filtered virtual/Hyper-V/vEthernet/Kernel-Debugger/Bluetooth/cloned adapters and deduplicated Ethernet cards in Task Manager Performance view on both Client collector and Server UI"
+                                     ]
+                     },
+                     {
+                         "Version":  "1.1.69",
+                         "BuildNumber":  "2026.12.05.1169",
+                         "ReleaseDate":  "2026-12-05",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Remote Win11 Task Manager, Windows Services Console, Critical Hardware Warnings \u0026 Iconic UI",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Removed oversized System Data heading and upgraded all System Data sub-tabs to stylish Apple squircle iconic pills"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.68",
                          "BuildNumber":  "2026.12.05.1168",
