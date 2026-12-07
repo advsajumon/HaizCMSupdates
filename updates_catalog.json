@@ -1,8 +1,22 @@
 ﻿{
-    "LatestVersion":  "1.1.72",
-    "LatestClientVersion":  "1.1.39",
+    "LatestVersion":  "1.1.73",
+    "LatestClientVersion":  "1.1.40",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.73",
+                         "BuildNumber":  "2026.12.07.1173",
+                         "ReleaseDate":  "2026-12-07",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Client Uninstall Stealth Guard, Data Recovery inside System Data and Haiz Media Recording Studio",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Suppressed Windows Programs and Features uninstall entry on Client-Only PCs while actively purging legacy client uninstall keys (Server uninstall entry preserved).",
+                                         "Moved Haiz File Recovery (Data Recovery) inside System Data sub-modules with auto-wrapping pill rows and a clean 10-item top navigation bar.",
+                                         "Upgraded Media Desktop Recorder into Haiz Media Recording and Schedule Studio with live mini preview, duration presets, one-time and daily schedules, browseable save folder and AVI MJPEG playback vault."
+                                     ]
+                     },
                      {
                          "Version":  "1.1.72",
                          "BuildNumber":  "2026.12.07.1172",

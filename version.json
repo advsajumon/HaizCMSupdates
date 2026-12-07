@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.72",
-    "client_version":  "1.1.39",
-    "release_date":  "2026-12-07 10:47",
+    "version":  "1.1.73",
+    "client_version":  "1.1.40",
+    "release_date":  "2026-12-07 11:44",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "33fc604f20f1edc5c4ab5f51d1257b05d67ea74ed9f6acfbd932e584e205d2a9",
-    "file_size":  46672536,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43MiIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDcgMTA6NDciLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjMzZmM2MDRmMjBmMWVkYzVjNGFiNWY1MWQxMjU3YjA1ZDY3ZWE3NGVkOWY2YWNmYmQ5MzJlNTg0ZTIwNWQyYTkiLCJmaWxlX3NpemUiOjQ2NjcyNTM2fQ.NFsQxzC1zpsR_-qAG0yBKMFqrtAu2kEmI31BYQn2MJ2efWs7To6x6mTd4r51Mecidxm6TKKPqdPz1mKUbyqvAg",
-    "release_notes":  "- Completely original Haiz Storage Studio Bento interface with Connected Drives cards, segmented allocation bars, interactive volume matrix, and gradient execution sheet"
+    "sha256":  "562b965f80e04cdfd359b52b2efc989733a71b568a0463136742bd2f770c5c71",
+    "file_size":  46697112,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43MyIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDcgMTE6NDQiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjU2MmI5NjVmODBlMDRjZGZkMzU5YjUyYjJlZmM5ODk3MzNhNzFiNTY4YTA0NjMxMzY3NDJiZDJmNzcwYzVjNzEiLCJmaWxlX3NpemUiOjQ2Njk3MTEyfQ.bnAWujZBM0cuTXpwa2qd6_u7AY5fDdN5fBklI8jyrZPXyHGBDEOvSakLz8yPgE6uJkHmPWDv91aLjf6ir9hnBQ",
+    "release_notes":  "- Suppressed Windows Programs and Features uninstall entry on Client-Only PCs while actively purging legacy client uninstall keys (Server uninstall entry preserved).\n- Moved Haiz File Recovery (Data Recovery) inside System Data sub-modules with auto-wrapping pill rows and a clean 10-item top navigation bar.\n- Upgraded Media Desktop Recorder into Haiz Media Recording \u0026 Schedule Studio with live mini preview, duration presets, one-time and daily schedules, browseable save folder and AVI MJPEG playback vault."
 }
