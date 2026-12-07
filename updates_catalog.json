@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.73",
-    "LatestClientVersion":  "1.1.40",
+    "LatestVersion":  "1.1.74",
+    "LatestClientVersion":  "1.1.41",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.74",
+                         "BuildNumber":  "2026.12.07.1174",
+                         "ReleaseDate":  "2026-12-07",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Windows 7/8 Winlogon Return-to-Login Guard \u0026 Separate Haiz Security Antivirus Uninstaller",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Added HaizLegacyGuard LocalSystem service, --winlogon live LogonUI capture, SendSAS Ctrl+Alt+Del, and automatic RDP-close/lock handoff back to Windows 7/8 Login Screen."
+                                     ]
+                     },
                      {
                          "Version":  "1.1.73",
                          "BuildNumber":  "2026.12.07.1173",

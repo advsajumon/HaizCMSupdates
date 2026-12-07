@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.73",
-    "client_version":  "1.1.40",
-    "release_date":  "2026-12-07 11:44",
+    "version":  "1.1.74",
+    "client_version":  "1.1.41",
+    "release_date":  "2026-12-07 13:02",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "562b965f80e04cdfd359b52b2efc989733a71b568a0463136742bd2f770c5c71",
-    "file_size":  46697112,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43MyIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDcgMTE6NDQiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjU2MmI5NjVmODBlMDRjZGZkMzU5YjUyYjJlZmM5ODk3MzNhNzFiNTY4YTA0NjMxMzY3NDJiZDJmNzcwYzVjNzEiLCJmaWxlX3NpemUiOjQ2Njk3MTEyfQ.bnAWujZBM0cuTXpwa2qd6_u7AY5fDdN5fBklI8jyrZPXyHGBDEOvSakLz8yPgE6uJkHmPWDv91aLjf6ir9hnBQ",
-    "release_notes":  "- Suppressed Windows Programs and Features uninstall entry on Client-Only PCs while actively purging legacy client uninstall keys (Server uninstall entry preserved).\n- Moved Haiz File Recovery (Data Recovery) inside System Data sub-modules with auto-wrapping pill rows and a clean 10-item top navigation bar.\n- Upgraded Media Desktop Recorder into Haiz Media Recording \u0026 Schedule Studio with live mini preview, duration presets, one-time and daily schedules, browseable save folder and AVI MJPEG playback vault."
+    "sha256":  "081d74d4ebb1afe6c69f414070547524d86d2fe492b0b3356a1606d9e529a259",
+    "file_size":  46753432,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43NCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDcgMTM6MDIiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjA4MWQ3NGQ0ZWJiMWFmZTZjNjlmNDE0MDcwNTQ3NTI0ZDg2ZDJmZTQ5MmIwYjMzNTZhMTYwNmQ5ZTUyOWEyNTkiLCJmaWxlX3NpemUiOjQ2NzUzNDMyfQ.xT73B6w54SNo1yRyp4kFHAAItc8iw2qPhXCb5lB_7AEXU5dWULuNauclrpWwCvcp5cjkKXIMmyhL9Hm1TrSGCA",
+    "release_notes":  "- Added HaizLegacyGuard LocalSystem service, --winlogon live LogonUI capture, SendSAS Ctrl+Alt+Del, and automatic RDP-close/lock handoff back to Windows 7/8 Login Screen."
 }
