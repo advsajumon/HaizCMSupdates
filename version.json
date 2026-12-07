@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.76",
-    "client_version":  "1.1.43",
-    "release_date":  "2026-12-07 14:53",
+    "version":  "1.1.77",
+    "client_version":  "1.1.44",
+    "release_date":  "2026-12-07 16:29",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "05dc5e995ec8296a8bbb73820895f85c1cea19274451d2d8479738c4430d4610",
-    "file_size":  46776984,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43NiIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDcgMTQ6NTMiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjA1ZGM1ZTk5NWVjODI5NmE4YmJiNzM4MjA4OTVmODVjMWNlYTE5Mjc0NDUxZDJkODQ3OTczOGM0NDMwZDQ2MTAiLCJmaWxlX3NpemUiOjQ2Nzc2OTg0fQ.5Exht3BUTGnoNrW6TyZY4nLkAmM6JfmgIyUlOBqxJtzDlD1Jq-S1IiCVVQf85eJBjM_s-v_PNwkCx67dS_ujBg",
-    "release_notes":  "- Added Main Group and nested Sub-Group hierarchy across Left Sidebar, Home Page Group Ribbon, Tile group badges, and move/create/rename/delete dialogs."
+    "sha256":  "edf8b911f89ee695d10eaff1fac34aa40195bee3fef3fb161bf914550a405700",
+    "file_size":  47136920,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43NyIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDcgMTY6MjkiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImVkZjhiOTExZjg5ZWU2OTVkMTBlYWZmMWZhYzM0YWE0MDE5NWJlZTNmZWYzZmIxNjFiZjkxNDU1MGE0MDU3MDAiLCJmaWxlX3NpemUiOjQ3MTM2OTIwfQ.Jnl8QGOaeDaEhqILrvUkAPMunAapARXAmm4iPwAUPy6ozSMn-2htyQmDUbRgX0Kfpm1IgTik-BjQCQrdkbSDDA",
+    "release_notes":  "- Eliminated severe lag across Windows XP/7/8/8.1 with 1ms multimedia timer, LockBits frame-hash skip, non-blocking ThreadPool command dispatch \u0026 instant wake events"
 }
