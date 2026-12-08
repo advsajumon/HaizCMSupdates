@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.78",
-    "LatestClientVersion":  "1.1.45",
+    "LatestVersion":  "1.1.79",
+    "LatestClientVersion":  "1.1.46",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.79",
+                         "BuildNumber":  "2026.12.08.1179",
+                         "ReleaseDate":  "2026-12-08",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "v1.1.79: Win8.1 Session/Ctrl+Alt+Del Overhaul, Legacy Security Studio UI, 10GB Transfer Progress, SysInfo OS \u0026 RAM/Disk Cleanup",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Fixed Win 8.1/Legacy session desktop tracking, disconnected RDP reattachment via WTSConnectSessionW/tscon, OTA --winlogon handoff, and hardware scan-code Ctrl+Alt+Del input"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.78",
                          "BuildNumber":  "2026.12.07.1178",
