@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.79",
+    "LatestVersion":  "1.1.80",
     "LatestClientVersion":  "1.1.46",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.80",
+                         "BuildNumber":  "2026.12.08.1180",
+                         "ReleaseDate":  "2026-12-08",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Apple-Glass Splash \u0026 Admin Login, Auto Login, Forgot/Change Password, Header Admin Menu \u0026 Hardened Code Lock",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Added Apple Frosted Glass 0-100% Splash Screen with Haiz Logo on Server startup"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.79",
                          "BuildNumber":  "2026.12.08.1179",

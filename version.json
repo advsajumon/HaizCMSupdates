@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.79",
+    "version":  "1.1.80",
     "client_version":  "1.1.46",
-    "release_date":  "2026-12-08 10:15",
+    "release_date":  "2026-12-08 11:56",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "c4a83b818e0663d8a6e3e81e8d105196a14f4e9fd1e01d1c114cdd37ea3af28b",
-    "file_size":  47233176,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS43OSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDggMTA6MTUiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImM0YTgzYjgxOGUwNjYzZDhhNmUzZTgxZThkMTA1MTk2YTE0ZjRlOWZkMWUwMWQxYzExNGNkZDM3ZWEzYWYyOGIiLCJmaWxlX3NpemUiOjQ3MjMzMTc2fQ.x8yy_B86dVzs8qsZbBx7h5wSDGjm_t9kIoo_NAMghWpa2yvavGtL6jFigsBPidYb_bTx_w-uyKyQCCgWn-VvAA",
-    "release_notes":  "- Haiz Computer Monitoring System Server v1.1.79 / Client v1.1.46"
+    "sha256":  "c7318e09691173ab2f70d856d7dbc18c83a6147f9e93cd90fb200055fa93b48a",
+    "file_size":  47245464,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44MCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDggMTE6NTYiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImM3MzE4ZTA5NjkxMTczYWIyZjcwZDg1NmQ3ZGJjMThjODNhNjE0N2Y5ZTkzY2Q5MGZiMjAwMDU1ZmE5M2I0OGEiLCJmaWxlX3NpemUiOjQ3MjQ1NDY0fQ.HMrcmZF66F5umMYu9wQSNydGx9YIzmYHlacCQVW90wadsk9h4O14-kKeCXDl6PfCW-zDeeyr5HDBcBKWM0ILBw",
+    "release_notes":  "- Added Apple Frosted Glass 0-100% Splash Screen with Haiz Logo on Server startup"
 }
