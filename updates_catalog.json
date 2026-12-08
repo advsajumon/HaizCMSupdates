@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.80",
+    "LatestVersion":  "1.1.81",
     "LatestClientVersion":  "1.1.46",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.81",
+                         "BuildNumber":  "2026.12.08.1181",
+                         "ReleaseDate":  "2026-12-08",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "v1.1.81: Version Display on Login, Old-Password Reset, Streamlined Change Password \u0026 Code Lock",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Replaced Login page hint text with Version number"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.80",
                          "BuildNumber":  "2026.12.08.1180",
