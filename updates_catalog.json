@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.81",
-    "LatestClientVersion":  "1.1.46",
+    "LatestVersion":  "1.1.82",
+    "LatestClientVersion":  "1.1.47",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.82",
+                         "BuildNumber":  "2026.12.08.1182",
+                         "ReleaseDate":  "2026-12-08",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "v1.1.82 Remote Keyboard Fix, Active Client Antivirus \u0026 Sleep Sync Across All Windows",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Fixed remote keyboard typing and stuck Win/modifier keys across Windows 7, 8, 8.1, 10 and 11"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.81",
                          "BuildNumber":  "2026.12.08.1181",

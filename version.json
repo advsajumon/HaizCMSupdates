@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.81",
-    "client_version":  "1.1.46",
-    "release_date":  "2026-12-08 12:16",
+    "version":  "1.1.82",
+    "client_version":  "1.1.47",
+    "release_date":  "2026-12-08 14:39",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "e3825d138b3d76d52f4ef67003b580a7a397ae208fb0ff27acbafe9b1b7ef331",
-    "file_size":  47242904,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44MSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDggMTI6MTYiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImUzODI1ZDEzOGIzZDc2ZDUyZjRlZjY3MDAzYjU4MGE3YTM5N2FlMjA4ZmIwZmYyN2FjYmFmZTliMWI3ZWYzMzEiLCJmaWxlX3NpemUiOjQ3MjQyOTA0fQ.ynyr7AEQATb1jO9mNzJ3tfa1uok3JQAdbOiHtt209gDNIoNX_qSWVeWCHi0oT0GH3l1Qdq_L_oMZtwPAT75XAw",
-    "release_notes":  "- Replaced Login page hint text with Version number"
+    "sha256":  "b56aa59ed23c8d03c9553baee3e9e85b3cecea976cac6c2379b6b481af301e83",
+    "file_size":  47268504,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44MiIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDggMTQ6MzkiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImI1NmFhNTllZDIzYzhkMDNjOTU1M2JhZWUzZTllODViM2NlY2VhOTc2Y2FjNmMyMzc5YjZiNDgxYWYzMDFlODMiLCJmaWxlX3NpemUiOjQ3MjY4NTA0fQ.AxhUYZVj9FhHu_F9XIw3Er6l3Xa_LXfRGhV-XrMmcEmbGLdz7qD7Bse0GjWlt48crTWb6RacII2cLvJj2vUIAg",
+    "release_notes":  "- Fixed remote keyboard typing and stuck Win/modifier keys across Windows 7, 8, 8.1, 10 and 11"
 }
