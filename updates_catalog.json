@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.82",
-    "LatestClientVersion":  "1.1.47",
+    "LatestVersion":  "1.1.83",
+    "LatestClientVersion":  "1.1.48",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.83",
+                         "BuildNumber":  "2026.12.08.1183",
+                         "ReleaseDate":  "2026-12-08",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "IP Scanner True Gateway \u0026 Internet, Notification/Critical Clear + 50-Log Cap + Settings History \u0026 Legacy AV/USB Auto-Guard",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "IP Scanner displays only genuine configured Default Gateway box IPs (eliminates false server gateway inheritance) and accurate real Internet status"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.82",
                          "BuildNumber":  "2026.12.08.1182",

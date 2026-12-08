@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.82",
-    "client_version":  "1.1.47",
-    "release_date":  "2026-12-08 14:39",
+    "version":  "1.1.83",
+    "client_version":  "1.1.48",
+    "release_date":  "2026-12-08 16:26",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "b56aa59ed23c8d03c9553baee3e9e85b3cecea976cac6c2379b6b481af301e83",
-    "file_size":  47268504,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44MiIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDggMTQ6MzkiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImI1NmFhNTllZDIzYzhkMDNjOTU1M2JhZWUzZTllODViM2NlY2VhOTc2Y2FjNmMyMzc5YjZiNDgxYWYzMDFlODMiLCJmaWxlX3NpemUiOjQ3MjY4NTA0fQ.AxhUYZVj9FhHu_F9XIw3Er6l3Xa_LXfRGhV-XrMmcEmbGLdz7qD7Bse0GjWlt48crTWb6RacII2cLvJj2vUIAg",
-    "release_notes":  "- Fixed remote keyboard typing and stuck Win/modifier keys across Windows 7, 8, 8.1, 10 and 11"
+    "sha256":  "1ce88e1f4ecbe28d9ac60152b1f88b3ed64f6f26c9da0f92daf1f569ad306f0a",
+    "file_size":  47355544,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44MyIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDggMTY6MjYiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjFjZTg4ZTFmNGVjYmUyOGQ5YWM2MDE1MmIxZjg4YjNlZDY0ZjZmMjZjOWRhMGY5MmRhZjFmNTY5YWQzMDZmMGEiLCJmaWxlX3NpemUiOjQ3MzU1NTQ0fQ.kgJ-xNqv8fyh1Br8WrLdUoRwGUbeDqCeAeLZ_at7H0_k5DpbG4QlBv1U9jw_pimVfxa7Q3lvuk3mOltFhFV7Dw",
+    "release_notes":  "- IP Scanner displays only genuine configured Default Gateway box IPs (eliminates false server gateway inheritance) and accurate real Internet status"
 }
