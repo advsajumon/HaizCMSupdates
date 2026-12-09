@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.89",
+    "LatestVersion":  "1.1.90",
     "LatestClientVersion":  "1.1.54",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.90",
+                         "BuildNumber":  "2026.12.09.1190",
+                         "ReleaseDate":  "2026-12-09",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Pure In-Window Embedded HD RDP + Top Close Header \u0026 Fixed mstscax COM Vtable/DPI Sizing",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Always open HD RDP strictly inside FullScreenViewerForm viewport box (never separate external mstsc.exe window)"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.89",
                          "BuildNumber":  "2026.12.09.1189",

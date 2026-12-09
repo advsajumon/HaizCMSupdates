@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.89",
+    "version":  "1.1.90",
     "client_version":  "1.1.54",
-    "release_date":  "2026-12-09 13:56",
+    "release_date":  "2026-12-09 15:12",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "8960f79cd31040d2e0792fa73ecad1dc0ca3bdb8ff93887ff14068fded18abea",
-    "file_size":  47601304,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44OSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDkgMTM6NTYiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6Ijg5NjBmNzljZDMxMDQwZDJlMDc5MmZhNzNlY2FkMWRjMGNhM2JkYjhmZjkzODg3ZmYxNDA2OGZkZWQxOGFiZWEiLCJmaWxlX3NpemUiOjQ3NjAxMzA0fQ.EryV5US8S0YHmVJnKXsjEhWLpQt86dWfqzyKNnSasLNm62Kaqdb4mYEf7kJSZ1ClAyanvq497O4tMuBlxWtzDA",
-    "release_notes":  "- Launch native Full-Screen mstsc.exe with generated 1080p/DPI-scaled .rdp profile for zero-password TERMSRV Vault sign-in"
+    "sha256":  "a2d0ac9f7690dd9b5add70bcc3a8ee571901bfad8694a4dc25519be57eabcf5e",
+    "file_size":  47604376,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS45MCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDkgMTU6MTIiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImEyZDBhYzlmNzY5MGRkOWI1YWRkNzBiY2MzYThlZTU3MTkwMWJmYWQ4Njk0YTRkYzI1NTE5YmU1N2VhYmNmNWUiLCJmaWxlX3NpemUiOjQ3NjA0Mzc2fQ.-RNXT6jXVbjfFod4--6JT7DEIsITkVy04ik-LT1qdts5ABxJJ-IKxBk1Bqj9kJsW7EaFDlT3xOAYa8XeBmauBQ",
+    "release_notes":  "- Always open HD RDP strictly inside FullScreenViewerForm viewport box (never separate external mstsc.exe window)"
 }
