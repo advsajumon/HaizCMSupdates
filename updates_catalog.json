@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.85",
-    "LatestClientVersion":  "1.1.50",
+    "LatestVersion":  "1.1.86",
+    "LatestClientVersion":  "1.1.51",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.86",
+                         "BuildNumber":  "2026.12.09.1186",
+                         "ReleaseDate":  "2026-12-09",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Multi-IP Windows Server Auto-Identity Learning, All-IP Handshake \u0026 Firewall Hardening",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Persist KnownIpAddresses across SavedComputerStore and Client/Legacy AllIpAddresses in HandshakeInfo + HAIZ_AUTH_OK"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.85",
                          "BuildNumber":  "2026.12.09.1185",

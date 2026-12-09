@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.85",
-    "client_version":  "1.1.50",
-    "release_date":  "2026-12-09 10:59",
+    "version":  "1.1.86",
+    "client_version":  "1.1.51",
+    "release_date":  "2026-12-09 11:38",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "31e70783a66df85918fbb63acf3368b710b6aef5b685025da7e160377ccaee24",
-    "file_size":  47516824,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44NSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDkgMTA6NTkiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjMxZTcwNzgzYTY2ZGY4NTkxOGZiYjYzYWNmMzM2OGI3MTBiNmFlZjViNjg1MDI1ZGE3ZTE2MDM3N2NjYWVlMjQiLCJmaWxlX3NpemUiOjQ3NTE2ODI0fQ.TRANzGvZMKWFhhpZctO5bAeIQzbQ43CT0-72ixo745iawYu1Jd7gV9qKZXY1ZZ8pU2ApDBZB26DTPPHqJaLGCg",
-    "release_notes":  "- Eliminate Defender Controlled Folder Access blocked errors across Windows Server 2016/2019/2022/2025"
+    "sha256":  "f9959f648b458b27fe6738efb384ca105d01aae8c5d4e753221abce91c6fb758",
+    "file_size":  47522968,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44NiIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDkgMTE6MzgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImY5OTU5ZjY0OGI0NThiMjdmZTY3MzhlZmIzODRjYTEwNWQwMWFhZThjNWQ0ZTc1MzIyMWFiY2U5MWM2ZmI3NTgiLCJmaWxlX3NpemUiOjQ3NTIyOTY4fQ.XJwLB45R3rtRVWrNHhdtD_lrK3Mq63pt8pkaw9Ywo80_SoQ0u9OKjHQ2QRWdLIFket-_MIG3fhR6wfEGX4YnCw",
+    "release_notes":  "- Persist KnownIpAddresses across SavedComputerStore and Client/Legacy AllIpAddresses in HandshakeInfo + HAIZ_AUTH_OK"
 }
