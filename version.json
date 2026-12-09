@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.86",
-    "client_version":  "1.1.51",
-    "release_date":  "2026-12-09 11:38",
+    "version":  "1.1.87",
+    "client_version":  "1.1.52",
+    "release_date":  "2026-12-09 13:02",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "f9959f648b458b27fe6738efb384ca105d01aae8c5d4e753221abce91c6fb758",
-    "file_size":  47522968,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44NiIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDkgMTE6MzgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImY5OTU5ZjY0OGI0NThiMjdmZTY3MzhlZmIzODRjYTEwNWQwMWFhZThjNWQ0ZTc1MzIyMWFiY2U5MWM2ZmI3NTgiLCJmaWxlX3NpemUiOjQ3NTIyOTY4fQ.XJwLB45R3rtRVWrNHhdtD_lrK3Mq63pt8pkaw9Ywo80_SoQ0u9OKjHQ2QRWdLIFket-_MIG3fhR6wfEGX4YnCw",
-    "release_notes":  "- Persist KnownIpAddresses across SavedComputerStore and Client/Legacy AllIpAddresses in HandshakeInfo + HAIZ_AUTH_OK"
+    "sha256":  "e7330058e9d772ecb503f9cdfd58b7a55b59630cfa256b6b49b0ea9f964cf370",
+    "file_size":  47596184,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44NyIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDkgMTM6MDIiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImU3MzMwMDU4ZTlkNzcyZWNiNTAzZjljZGZkNThiN2E1NWI1OTYzMGNmYTI1NmI2YjQ5YjBlYTlmOTY0Y2YzNzAiLCJmaWxlX3NpemUiOjQ3NTk2MTg0fQ.fpGelO3TYEOWCa_q_DP-Gr1JKyYX0gC4HnxiYN36PEaz5hcScA1zVsd07fh3F4o7wpX96ikSS2q4nbx0EbthDQ",
+    "release_notes":  "- Add LocalSystem OtaStaging atomic upgrade handler inside HaizLegacyGuard service + harden --silent-client-ota against UAC/service respawn races"
 }

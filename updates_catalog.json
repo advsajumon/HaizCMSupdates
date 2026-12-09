@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.86",
-    "LatestClientVersion":  "1.1.51",
+    "LatestVersion":  "1.1.87",
+    "LatestClientVersion":  "1.1.52",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.87",
+                         "BuildNumber":  "2026.12.09.1187",
+                         "ReleaseDate":  "2026-12-09",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Legacy LocalSystem OtaStaging Fix, Remote Resolution Switcher, Fill Screen \u0026 Embedded HD RDP",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Add LocalSystem OtaStaging atomic upgrade handler inside HaizLegacyGuard service + harden --silent-client-ota against UAC/service respawn races"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.86",
                          "BuildNumber":  "2026.12.09.1186",
