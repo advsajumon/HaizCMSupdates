@@ -1,8 +1,32 @@
 ﻿{
-    "LatestVersion":  "1.1.83",
-    "LatestClientVersion":  "1.1.48",
+    "LatestVersion":  "1.1.85",
+    "LatestClientVersion":  "1.1.50",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.85",
+                         "BuildNumber":  "2026.12.09.1185",
+                         "ReleaseDate":  "2026-12-09",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Windows Server 2003-2025 CFA Guard, Zero-Duplicate Client \u0026 Winlogon/CAD Sign-In",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Eliminate Defender Controlled Folder Access blocked errors across Windows Server 2016/2019/2022/2025"
+                                     ]
+                     },
+                     {
+                         "Version":  "1.1.84",
+                         "BuildNumber":  "2026.12.09.1184",
+                         "ReleaseDate":  "2026-12-09",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Haiz Processor Diagnostic Tool \u0026 Haiz Motherboard Diagnostic Tool Studio Suite",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Added native Haiz Processor Diagnostic Tool with 11 diagnostic verification modules and per-core live clock telemetry"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.83",
                          "BuildNumber":  "2026.12.08.1183",

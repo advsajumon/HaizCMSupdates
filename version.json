@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.84",
-    "client_version":  "1.1.49",
-    "release_date":  "2026-12-09 09:51",
+    "version":  "1.1.85",
+    "client_version":  "1.1.50",
+    "release_date":  "2026-12-09 10:59",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "4352389efe6c9945ed745a0b24465a7267e71570f776f1920f64629806f6c36a",
-    "file_size":  47497368,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44NCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDkgMDk6NTEiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjQzNTIzODllZmU2Yzk5NDVlZDc0NWEwYjI0NDY1YTcyNjdlNzE1NzBmNzc2ZjE5MjBmNjQ2Mjk4MDZmNmMzNmEiLCJmaWxlX3NpemUiOjQ3NDk3MzY4fQ.XqsIzc_1r0eH6Y0XFrcbUlwoelDbeMDKuXMQl6KUlbVZBTWAd61tYdKjlnjBR9giGiWohXDkVrmyRHDMqcPPBg",
-    "release_notes":  "- Added native Haiz Processor Diagnostic Tool with 11 diagnostic verification modules and per-core live clock telemetry"
+    "sha256":  "31e70783a66df85918fbb63acf3368b710b6aef5b685025da7e160377ccaee24",
+    "file_size":  47516824,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44NSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDkgMTA6NTkiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjMxZTcwNzgzYTY2ZGY4NTkxOGZiYjYzYWNmMzM2OGI3MTBiNmFlZjViNjg1MDI1ZGE3ZTE2MDM3N2NjYWVlMjQiLCJmaWxlX3NpemUiOjQ3NTE2ODI0fQ.TRANzGvZMKWFhhpZctO5bAeIQzbQ43CT0-72ixo745iawYu1Jd7gV9qKZXY1ZZ8pU2ApDBZB26DTPPHqJaLGCg",
+    "release_notes":  "- Eliminate Defender Controlled Folder Access blocked errors across Windows Server 2016/2019/2022/2025"
 }
