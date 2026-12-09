@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.88",
-    "LatestClientVersion":  "1.1.53",
+    "LatestVersion":  "1.1.89",
+    "LatestClientVersion":  "1.1.54",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.89",
+                         "BuildNumber":  "2026.12.09.1189",
+                         "ReleaseDate":  "2026-12-09",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "1-Click Zero-Password Full-Screen HD RDP via Native mstsc \u0026 DPI Physical Scaling",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Launch native Full-Screen mstsc.exe with generated 1080p/DPI-scaled .rdp profile for zero-password TERMSRV Vault sign-in"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.88",
                          "BuildNumber":  "2026.12.09.1188",

@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.88",
-    "client_version":  "1.1.53",
-    "release_date":  "2026-12-09 13:28",
+    "version":  "1.1.89",
+    "client_version":  "1.1.54",
+    "release_date":  "2026-12-09 13:56",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "1b646787992f1c91fe582250607084ce2444cf61fa323200944b014abf4bd4fa",
-    "file_size":  47599256,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44OCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDkgMTM6MjgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjFiNjQ2Nzg3OTkyZjFjOTFmZTU4MjI1MDYwNzA4NGNlMjQ0NGNmNjFmYTMyMzIwMDk0NGIwMTRhYmY0YmQ0ZmEiLCJmaWxlX3NpemUiOjQ3NTk5MjU2fQ.2kadqnblPInj-M36SM1z_CS2OeNHj6IdTZV4ole0swsym_3HEMgzfFcYglEkCOQhxZFYS0GJIUtU7wRImfr_BQ",
-    "release_notes":  "- Eliminate blocking password popup when clicking HD RDP; auto-connect silently using Windows Credential Manager (TERMSRV/*) and DPAPI cache with self-signed LAN auth bypass and auto-recovery on disconnect"
+    "sha256":  "8960f79cd31040d2e0792fa73ecad1dc0ca3bdb8ff93887ff14068fded18abea",
+    "file_size":  47601304,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44OSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDkgMTM6NTYiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6Ijg5NjBmNzljZDMxMDQwZDJlMDc5MmZhNzNlY2FkMWRjMGNhM2JkYjhmZjkzODg3ZmYxNDA2OGZkZWQxOGFiZWEiLCJmaWxlX3NpemUiOjQ3NjAxMzA0fQ.EryV5US8S0YHmVJnKXsjEhWLpQt86dWfqzyKNnSasLNm62Kaqdb4mYEf7kJSZ1ClAyanvq497O4tMuBlxWtzDA",
+    "release_notes":  "- Launch native Full-Screen mstsc.exe with generated 1080p/DPI-scaled .rdp profile for zero-password TERMSRV Vault sign-in"
 }
