@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.83",
-    "client_version":  "1.1.48",
-    "release_date":  "2026-12-08 16:26",
+    "version":  "1.1.84",
+    "client_version":  "1.1.49",
+    "release_date":  "2026-12-09 09:51",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "1ce88e1f4ecbe28d9ac60152b1f88b3ed64f6f26c9da0f92daf1f569ad306f0a",
-    "file_size":  47355544,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44MyIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDggMTY6MjYiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjFjZTg4ZTFmNGVjYmUyOGQ5YWM2MDE1MmIxZjg4YjNlZDY0ZjZmMjZjOWRhMGY5MmRhZjFmNTY5YWQzMDZmMGEiLCJmaWxlX3NpemUiOjQ3MzU1NTQ0fQ.kgJ-xNqv8fyh1Br8WrLdUoRwGUbeDqCeAeLZ_at7H0_k5DpbG4QlBv1U9jw_pimVfxa7Q3lvuk3mOltFhFV7Dw",
-    "release_notes":  "- IP Scanner displays only genuine configured Default Gateway box IPs (eliminates false server gateway inheritance) and accurate real Internet status"
+    "sha256":  "4352389efe6c9945ed745a0b24465a7267e71570f776f1920f64629806f6c36a",
+    "file_size":  47497368,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS44NCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDkgMDk6NTEiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjQzNTIzODllZmU2Yzk5NDVlZDc0NWEwYjI0NDY1YTcyNjdlNzE1NzBmNzc2ZjE5MjBmNjQ2Mjk4MDZmNmMzNmEiLCJmaWxlX3NpemUiOjQ3NDk3MzY4fQ.XqsIzc_1r0eH6Y0XFrcbUlwoelDbeMDKuXMQl6KUlbVZBTWAd61tYdKjlnjBR9giGiWohXDkVrmyRHDMqcPPBg",
+    "release_notes":  "- Added native Haiz Processor Diagnostic Tool with 11 diagnostic verification modules and per-core live clock telemetry"
 }
