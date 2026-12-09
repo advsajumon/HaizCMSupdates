@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.91",
+    "LatestVersion":  "1.1.92",
     "LatestClientVersion":  "1.1.54",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.92",
+                         "BuildNumber":  "2026.12.09.1192",
+                         "ReleaseDate":  "2026-12-09",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Incremental update Server v1.1.92 / Client v1.1.54 built and packaged via Haiz Installer"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.91",
                          "BuildNumber":  "2026.12.09.1191",
