@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.90",
+    "LatestVersion":  "1.1.91",
     "LatestClientVersion":  "1.1.54",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.91",
+                         "BuildNumber":  "2026.12.09.1191",
+                         "ReleaseDate":  "2026-12-09",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Files Drive Cards \u0026 Disk Icons, Clean Update Center + Full Release Notes, Complete IP Reports \u0026 Colorful Header Icons",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Upgraded System Data -\u003e Files with Disk-Management-style Hard Disk / USB squircle icons and visual Drive Capacity/Free Space cards"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.90",
                          "BuildNumber":  "2026.12.09.1190",

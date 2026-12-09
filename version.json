@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.90",
+    "version":  "1.1.91",
     "client_version":  "1.1.54",
-    "release_date":  "2026-12-09 15:12",
+    "release_date":  "2026-12-09 16:11",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "a2d0ac9f7690dd9b5add70bcc3a8ee571901bfad8694a4dc25519be57eabcf5e",
-    "file_size":  47604376,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS45MCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDkgMTU6MTIiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImEyZDBhYzlmNzY5MGRkOWI1YWRkNzBiY2MzYThlZTU3MTkwMWJmYWQ4Njk0YTRkYzI1NTE5YmU1N2VhYmNmNWUiLCJmaWxlX3NpemUiOjQ3NjA0Mzc2fQ.-RNXT6jXVbjfFod4--6JT7DEIsITkVy04ik-LT1qdts5ABxJJ-IKxBk1Bqj9kJsW7EaFDlT3xOAYa8XeBmauBQ",
-    "release_notes":  "- Always open HD RDP strictly inside FullScreenViewerForm viewport box (never separate external mstsc.exe window)"
+    "sha256":  "82fdaded303ddb461887cf2dc24caaeadd5ed3057b47de73421f955e8b3db91a",
+    "file_size":  47671960,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS45MSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDkgMTY6MTEiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjgyZmRhZGVkMzAzZGRiNDYxODg3Y2YyZGMyNGNhYWVhZGQ1ZWQzMDU3YjQ3ZGU3MzQyMWY5NTVlOGIzZGI5MWEiLCJmaWxlX3NpemUiOjQ3NjcxOTYwfQ.ONCY4oViIicUxiciP7gJE-w67GAUghgL9Ivds34jT91RR5HnTlXiLNGyH-8VMMSLzRmlg0Jc2ycO7BLJBoh2DA",
+    "release_notes":  "- Upgraded System Data -\u003e Files with Disk-Management-style Hard Disk / USB squircle icons and visual Drive Capacity/Free Space cards"
 }
