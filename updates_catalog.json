@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.87",
-    "LatestClientVersion":  "1.1.52",
+    "LatestVersion":  "1.1.88",
+    "LatestClientVersion":  "1.1.53",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.88",
+                         "BuildNumber":  "2026.12.09.1188",
+                         "ReleaseDate":  "2026-12-09",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Zero-Prompt 1-Click Auto HD RDP via Windows TERMSRV Vault \u0026 DPAPI",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Eliminate blocking password popup when clicking HD RDP; auto-connect silently using Windows Credential Manager (TERMSRV/*) and DPAPI cache with self-signed LAN auth bypass and auto-recovery on disconnect"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.87",
                          "BuildNumber":  "2026.12.09.1187",
