@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.93",
-    "LatestClientVersion":  "1.1.54",
+    "LatestVersion":  "1.1.94",
+    "LatestClientVersion":  "1.1.55",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.94",
+                         "BuildNumber":  "2026.12.10.1194",
+                         "ReleaseDate":  "2026-12-10",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "v1.1.94: Full-HD 1080p MP4/AVI Screen Recording (12-24 FPS) \u0026 HD Live Camera Studio (Live View + Video Recording + HQ Photo)",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Upgraded Haiz Screen Recording to true Full-HD 1080p with aspect-preserving scaling, monotonic 12-24 FPS pacing, HD stream auto-boost, and native Windows Media Foundation H.264 MP4 alongside Q=92-96 HD AVI"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.93",
                          "BuildNumber":  "2026.12.10.1193",
