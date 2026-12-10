@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.92",
+    "version":  "1.1.93",
     "client_version":  "1.1.54",
-    "release_date":  "2026-12-09 17:08",
+    "release_date":  "2026-12-10 10:21",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "146e0c906d30f4f4d1cfd22977212506885bbedbbdfd2cb9491fa40c0fb980a6",
-    "file_size":  47687832,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS45MiIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMDkgMTc6MDgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjE0NmUwYzkwNmQzMGY0ZjRkMWNmZDIyOTc3MjEyNTA2ODg1YmJlZGJiZGZkMmNiOTQ5MWZhNDBjMGZiOTgwYTYiLCJmaWxlX3NpemUiOjQ3Njg3ODMyfQ.f-BgLc3AEjrRjg9duRypekZMoYMeEqcfxfEWOroR2WNXvYfcFX_cb78hQejr4sfCSYommJnuXfnoajV6_jiqAA",
-    "release_notes":  "- Haiz Computer Monitoring System Server v1.1.92 / Client v1.1.54"
+    "sha256":  "8d634aa7b41b8a973e6401791c50bb2fc9df9edad0cb6004d8cf0c78c4d61343",
+    "file_size":  47693976,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS45MyIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTAgMTA6MjEiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjhkNjM0YWE3YjQxYjhhOTczZTY0MDE3OTFjNTBiYjJmYzlkZjllZGFkMGNiNjAwNGQ4Y2YwYzc4YzRkNjEzNDMiLCJmaWxlX3NpemUiOjQ3NjkzOTc2fQ.RPCyTrRwjitdijuGs2OqzQiwwE_lgXnwAAdb61fMK_QFYyqHyOisGfKxZ66ktOss4uDLJ25tAjZdjPWNottWDg",
+    "release_notes":  "- Haiz Computer Monitoring System Server v1.1.93 / Client v1.1.54"
 }
