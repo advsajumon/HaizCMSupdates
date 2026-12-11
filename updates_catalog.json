@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.94",
-    "LatestClientVersion":  "1.1.55",
+    "LatestVersion":  "1.1.95",
+    "LatestClientVersion":  "1.1.56",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.95",
+                         "BuildNumber":  "2026.12.11.1195",
+                         "ReleaseDate":  "2026-12-11",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "v1.1.95: 10GB+ Binary Chunked File Transfer (.haizpart + No-Stall ACK), Media \u0026 Chat Integrated Inside System Data",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Fixed 10% (45 MB) upload freeze and enabled reliable 10GB+ file copy/paste/upload/download with PacketType.FileTransferChunk 1MB binary streaming, persistent .haizpart staging, non-UI-blocked ACKs, and Client log flood protection across Win10/11 \u0026 Legacy .NET 4.0"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.94",
                          "BuildNumber":  "2026.12.10.1194",

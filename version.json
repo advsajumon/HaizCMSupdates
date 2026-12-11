@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.94",
-    "client_version":  "1.1.55",
-    "release_date":  "2026-12-10 11:02",
+    "version":  "1.1.95",
+    "client_version":  "1.1.56",
+    "release_date":  "2026-12-11 12:38",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "233055ec98a618b32af4e10382bb038f1096d3297ed70b661512519a0d9a70a0",
-    "file_size":  47741080,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS45NCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTAgMTE6MDIiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjIzMzA1NWVjOThhNjE4YjMyYWY0ZTEwMzgyYmIwMzhmMTA5NmQzMjk3ZWQ3MGI2NjE1MTI1MTlhMGQ5YTcwYTAiLCJmaWxlX3NpemUiOjQ3NzQxMDgwfQ.jInSi2_Mvnng86e4x484ilju2kZX08clK1SHK7Iv9AM9FL_hqGUn-usQ8NsfTLI1KtTxGqt9KMiZgofzsZr6Ag",
-    "release_notes":  "- Upgraded Haiz Screen Recording to true Full-HD 1080p with aspect-preserving scaling, monotonic 12-24 FPS pacing, HD stream auto-boost, and native Windows Media Foundation H.264 MP4 alongside Q=92-96 HD AVI"
+    "sha256":  "b31651ba2d9c2f8a0a17f9c491d55e933bc24e1cf63e38524a72398c84fcdd98",
+    "file_size":  47776920,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS45NSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTEgMTI6MzgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImIzMTY1MWJhMmQ5YzJmOGEwYTE3ZjljNDkxZDU1ZTkzM2JjMjRlMWNmNjNlMzg1MjRhNzIzOThjODRmY2RkOTgiLCJmaWxlX3NpemUiOjQ3Nzc2OTIwfQ.eFcAgcTEhceES6KLMPLy-tZ2MDkLmUjb4DOO3YPjVUR0RetS2L4ea4okM4VGqSJJGJb6X86-0zuyiynUhuweBQ",
+    "release_notes":  "- Haiz Computer Monitoring System Server v1.1.95 / Client v1.1.56"
 }
