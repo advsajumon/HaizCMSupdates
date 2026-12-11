@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.95",
-    "LatestClientVersion":  "1.1.56",
+    "LatestVersion":  "1.1.96",
+    "LatestClientVersion":  "1.1.57",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.96",
+                         "BuildNumber":  "2026.12.11.1196",
+                         "ReleaseDate":  "2026-12-11",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Sidebar Option 3 + K7 ID41206 AV Fix + Protected Host Code -106 Resilient Loader",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Live Left Sidebar Option 3 (Compact Glass + OS Icons \u0026 OS Tags: W11/W10/W8.1/W7/XP/SRV/LNX/MAC)"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.95",
                          "BuildNumber":  "2026.12.11.1195",

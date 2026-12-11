@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.95",
-    "client_version":  "1.1.56",
-    "release_date":  "2026-12-11 12:38",
+    "version":  "1.1.96",
+    "client_version":  "1.1.57",
+    "release_date":  "2026-12-11 13:17",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "b31651ba2d9c2f8a0a17f9c491d55e933bc24e1cf63e38524a72398c84fcdd98",
-    "file_size":  47776920,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS45NSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTEgMTI6MzgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImIzMTY1MWJhMmQ5YzJmOGEwYTE3ZjljNDkxZDU1ZTkzM2JjMjRlMWNmNjNlMzg1MjRhNzIzOThjODRmY2RkOTgiLCJmaWxlX3NpemUiOjQ3Nzc2OTIwfQ.eFcAgcTEhceES6KLMPLy-tZ2MDkLmUjb4DOO3YPjVUR0RetS2L4ea4okM4VGqSJJGJb6X86-0zuyiynUhuweBQ",
-    "release_notes":  "- Haiz Computer Monitoring System Server v1.1.95 / Client v1.1.56"
+    "sha256":  "94db4bb88e20678a47c17863ea8f27b8327478ff51a7f522e89b749d8651f346",
+    "file_size":  47819928,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS45NiIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTEgMTM6MTciLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6Ijk0ZGI0YmI4OGUyMDY3OGE0N2MxNzg2M2VhOGYyN2I4MzI3NDc4ZmY1MWE3ZjUyMmU4OWI3NDlkODY1MWYzNDYiLCJmaWxlX3NpemUiOjQ3ODE5OTI4fQ.MmZlB50b-W9iASbd2D8WFGEiDLNux9RFL9HwzXmY0qLvMWwDuxBxvElATtZWJGsZuHPbYRHHcgvxgQcfNzeDDg",
+    "release_notes":  "- Live Left Sidebar Option 3 (Compact Glass + OS Icons \u0026 OS Tags: W11/W10/W8.1/W7/XP/SRV/LNX/MAC)"
 }
