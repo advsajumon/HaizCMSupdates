@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.97",
-    "client_version":  "1.1.58",
-    "release_date":  "2026-12-11 13:48",
+    "version":  "1.1.98",
+    "client_version":  "1.1.59",
+    "release_date":  "2026-12-11 15:59",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "8808c6f64f22ee19e803b4a9a55851ac2d0192fac8e12b7e8c42fb7385cba14b",
-    "file_size":  47821976,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS45NyIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTEgMTM6NDgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6Ijg4MDhjNmY2NGYyMmVlMTllODAzYjRhOWE1NTg1MWFjMmQwMTkyZmFjOGUxMmI3ZThjNDJmYjczODVjYmExNGIiLCJmaWxlX3NpemUiOjQ3ODIxOTc2fQ.WZH31ufF5b1BttwTUK-TzCY9jKyzhK9ETneU4HsmKOF_FP0D8Lc-3vp5s2erIiIj1T6fRSfs6cvmahuWzlPnDw",
-    "release_notes":  "- Pin HaizCMSupdates cloud manifest \u0026 binary downloads to live Git smart-HTTP commit SHA so Fastly CDN cache skew never causes SHA-256 mismatches"
+    "sha256":  "4fd9de8ef47e20afd53ffe658784a46166940c256dda29a900aeeeb3809354da",
+    "file_size":  47936664,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS45OCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTEgMTU6NTkiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjRmZDlkZThlZjQ3ZTIwYWZkNTNmZmU2NTg3ODRhNDYxNjY5NDBjMjU2ZGRhMjlhOTAwYWVlZWIzODA5MzU0ZGEiLCJmaWxlX3NpemUiOjQ3OTM2NjY0fQ.xs24vkymW4jjFm-gTvvnAcW0VflunhTkDvkBIulDuRSgoI6235sGAWA1frQ4NwVkKeqnlfZnrEPJ3t4PrRnTBw",
+    "release_notes":  "- Eliminated Protected host Code -106 / HR=0x800700E1 AV false positive via hex-encoded threat rule storage in Haiz.Shared.dll"
 }
