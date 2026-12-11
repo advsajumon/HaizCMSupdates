@@ -1,8 +1,20 @@
 ﻿{
-    "LatestVersion":  "1.1.96",
-    "LatestClientVersion":  "1.1.57",
+    "LatestVersion":  "1.1.97",
+    "LatestClientVersion":  "1.1.58",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.97",
+                         "BuildNumber":  "2026.12.11.1197",
+                         "ReleaseDate":  "2026-12-11",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Commit-Pinned Cloud Update Sync, CDN Mismatch \u0026 Truncated Stream Recovery",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Pin HaizCMSupdates cloud manifest \u0026 binary downloads to live Git smart-HTTP commit SHA so Fastly CDN cache skew never causes SHA-256 mismatches"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.96",
                          "BuildNumber":  "2026.12.11.1196",
