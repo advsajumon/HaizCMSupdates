@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.99",
-    "client_version":  "1.1.60",
-    "release_date":  "2026-12-12 10:08",
+    "version":  "1.1.100",
+    "client_version":  "1.1.61",
+    "release_date":  "2026-12-12 11:00",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "83fc36e9479a8efafeb7ab050d872dd34458f43d7e44a9f8fbbc6bbfdd0cbb28",
-    "file_size":  48041624,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS45OSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTIgMTA6MDgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjgzZmMzNmU5NDc5YThlZmFmZWI3YWIwNTBkODcyZGQzNDQ1OGY0M2Q3ZTQ0YTlmOGZiYmM2YmJmZGQwY2JiMjgiLCJmaWxlX3NpemUiOjQ4MDQxNjI0fQ.LugL03sr749Q_2cVulxjebg8AEI0W0HJYEbmpm0q1eP0qdDCgu9yGq7wZCJpKGkpKW7BoBWaIGlneB00x0QbBA",
-    "release_notes":  "- Added Remote Client PC and Local Server all-in-one target switching in Data Recovery Studio"
+    "sha256":  "2c214dbc7495b9cdc9925e08a5972716dfe7b9bbb71b1516a47ea9d33977aeea",
+    "file_size":  48045208,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS4xMDAiLCJyZWxlYXNlX2RhdGUiOiIyMDI2LTEyLTEyIDExOjAwIiwiZG93bmxvYWRfdXJsIjoiaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2FkdnNhanVtb24vSGFpekNNU3VwZGF0ZXMvbWFpbi9IYWl6Lkluc3RhbGxlci5leGUiLCJzaGEyNTYiOiIyYzIxNGRiYzc0OTViOWNkYzk5MjVlMDhhNTk3MjcxNmRmZTdiOWJiYjcxYjE1MTZhNDdlYTlkMzM5NzdhZWVhIiwiZmlsZV9zaXplIjo0ODA0NTIwOH0.6IaEPqlkleTmE95tAYpMZ5NNkNr4wnYfwNJ541T-1l0xxGIS0E5AYD1k8mB7jYmSaJXf97gP0Fl4r3usexbNAw",
+    "release_notes":  "- Incremental update Server v1.1.100 / Client v1.1.61 built and packaged via Haiz Installer"
 }
