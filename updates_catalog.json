@@ -1,8 +1,44 @@
 ﻿{
-    "LatestVersion":  "1.1.99",
-    "LatestClientVersion":  "1.1.60",
+    "LatestVersion":  "1.1.102",
+    "LatestClientVersion":  "1.1.63",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.102",
+                         "BuildNumber":  "2026.12.12.11102",
+                         "ReleaseDate":  "2026-12-12",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Multi-Depth Group Icons, Scrollable Group Dropdown, Group Rename Fix \u0026 Zero-Flicker Wall",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Distinct vector icons \u0026 colors per Group depth (Main Group, Sub-Group, Additional Nested Sub-Group Level 2/3/4+) across Sidebar Tree, Group Dropdown Filter, and Move-to-Group menu"
+                                     ]
+                     },
+                     {
+                         "Version":  "1.1.101",
+                         "BuildNumber":  "2026.12.12.11101",
+                         "ReleaseDate":  "2026-12-12",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Incremental update Server v1.1.101 / Client v1.1.62 built and packaged via Haiz Installer"
+                                     ]
+                     },
+                     {
+                         "Version":  "1.1.100",
+                         "BuildNumber":  "2026.12.12.11100",
+                         "ReleaseDate":  "2026-12-12",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Incremental update Server v1.1.100 / Client v1.1.61 built and packaged via Haiz Installer"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.99",
                          "BuildNumber":  "2026.12.12.1199",

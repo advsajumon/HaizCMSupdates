@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.101",
-    "client_version":  "1.1.62",
-    "release_date":  "2026-12-12 12:34",
+    "version":  "1.1.102",
+    "client_version":  "1.1.63",
+    "release_date":  "2026-12-12 13:13",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "f20743ede23a86b30fbaa1a11818fb2fabf4d19c0a4c722cf4c3f60b3453e842",
-    "file_size":  48049816,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS4xMDEiLCJyZWxlYXNlX2RhdGUiOiIyMDI2LTEyLTEyIDEyOjM0IiwiZG93bmxvYWRfdXJsIjoiaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2FkdnNhanVtb24vSGFpekNNU3VwZGF0ZXMvbWFpbi9IYWl6Lkluc3RhbGxlci5leGUiLCJzaGEyNTYiOiJmMjA3NDNlZGUyM2E4NmIzMGZiYWExYTExODE4ZmIyZmFiZjRkMTljMGE0YzcyMmNmNGMzZjYwYjM0NTNlODQyIiwiZmlsZV9zaXplIjo0ODA0OTgxNn0.oFrullY_ubvj3AZkVjHEHBj98NjkDX9_dFVg4LuQGn9Xess8uc8_R29LSbZN6Yq8CdTbQPORjtilxUEx2TRLCg",
-    "release_notes":  "- Incremental update Server v1.1.101 / Client v1.1.62 built and packaged via Haiz Installer"
+    "sha256":  "d7e6e07d4d586b1f3a25979dc154b646ab1ee70a4ce9121b631cf916dec5d6b4",
+    "file_size":  48057496,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS4xMDIiLCJyZWxlYXNlX2RhdGUiOiIyMDI2LTEyLTEyIDEzOjEzIiwiZG93bmxvYWRfdXJsIjoiaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2FkdnNhanVtb24vSGFpekNNU3VwZGF0ZXMvbWFpbi9IYWl6Lkluc3RhbGxlci5leGUiLCJzaGEyNTYiOiJkN2U2ZTA3ZDRkNTg2YjFmM2EyNTk3OWRjMTU0YjY0NmFiMWVlNzBhNGNlOTEyMWI2MzFjZjkxNmRlYzVkNmI0IiwiZmlsZV9zaXplIjo0ODA1NzQ5Nn0.txl1og-Q1M8DztsmhTpRYk_FxebhKVJfK2xXIzZuVDY3wLIvvRG4Bmu1jwYNPiQSaD_wo0WYzXae4dbmRfiqBw",
+    "release_notes":  "- Distinct vector icons \u0026 colors per Group depth (Main Group, Sub-Group, Additional Nested Sub-Group Level 2/3/4+) across Sidebar Tree, Group Dropdown Filter, and Move-to-Group menu"
 }
