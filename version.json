@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.100",
-    "client_version":  "1.1.61",
-    "release_date":  "2026-12-12 11:00",
+    "version":  "1.1.101",
+    "client_version":  "1.1.62",
+    "release_date":  "2026-12-12 12:34",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "2c214dbc7495b9cdc9925e08a5972716dfe7b9bbb71b1516a47ea9d33977aeea",
-    "file_size":  48045208,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS4xMDAiLCJyZWxlYXNlX2RhdGUiOiIyMDI2LTEyLTEyIDExOjAwIiwiZG93bmxvYWRfdXJsIjoiaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2FkdnNhanVtb24vSGFpekNNU3VwZGF0ZXMvbWFpbi9IYWl6Lkluc3RhbGxlci5leGUiLCJzaGEyNTYiOiIyYzIxNGRiYzc0OTViOWNkYzk5MjVlMDhhNTk3MjcxNmRmZTdiOWJiYjcxYjE1MTZhNDdlYTlkMzM5NzdhZWVhIiwiZmlsZV9zaXplIjo0ODA0NTIwOH0.6IaEPqlkleTmE95tAYpMZ5NNkNr4wnYfwNJ541T-1l0xxGIS0E5AYD1k8mB7jYmSaJXf97gP0Fl4r3usexbNAw",
-    "release_notes":  "- Incremental update Server v1.1.100 / Client v1.1.61 built and packaged via Haiz Installer"
+    "sha256":  "f20743ede23a86b30fbaa1a11818fb2fabf4d19c0a4c722cf4c3f60b3453e842",
+    "file_size":  48049816,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS4xMDEiLCJyZWxlYXNlX2RhdGUiOiIyMDI2LTEyLTEyIDEyOjM0IiwiZG93bmxvYWRfdXJsIjoiaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2FkdnNhanVtb24vSGFpekNNU3VwZGF0ZXMvbWFpbi9IYWl6Lkluc3RhbGxlci5leGUiLCJzaGEyNTYiOiJmMjA3NDNlZGUyM2E4NmIzMGZiYWExYTExODE4ZmIyZmFiZjRkMTljMGE0YzcyMmNmNGMzZjYwYjM0NTNlODQyIiwiZmlsZV9zaXplIjo0ODA0OTgxNn0.oFrullY_ubvj3AZkVjHEHBj98NjkDX9_dFVg4LuQGn9Xess8uc8_R29LSbZN6Yq8CdTbQPORjtilxUEx2TRLCg",
+    "release_notes":  "- Incremental update Server v1.1.101 / Client v1.1.62 built and packaged via Haiz Installer"
 }
