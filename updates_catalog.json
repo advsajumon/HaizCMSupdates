@@ -1,8 +1,32 @@
 ﻿{
-    "LatestVersion":  "1.1.97",
-    "LatestClientVersion":  "1.1.58",
+    "LatestVersion":  "1.1.99",
+    "LatestClientVersion":  "1.1.60",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
+                     {
+                         "Version":  "1.1.99",
+                         "BuildNumber":  "2026.12.12.1199",
+                         "ReleaseDate":  "2026-12-12",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Haiz Data \u0026 Partition Recovery Studio + Disk Management Bento Wizards",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Added Remote Client PC and Local Server all-in-one target switching in Data Recovery Studio"
+                                     ]
+                     },
+                     {
+                         "Version":  "1.1.98",
+                         "BuildNumber":  "2026.12.11.1198",
+                         "ReleaseDate":  "2026-12-11",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Switched Haiz.SetupEngine.x64.exe to launch official Microsoft signed .NET 10 apphost directly via LZMS Resource 904 (no Resource 901 vault)",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Eliminated Protected host Code -106 / HR=0x800700E1 AV false positive via hex-encoded threat rule storage in Haiz.Shared.dll"
+                                     ]
+                     },
                      {
                          "Version":  "1.1.97",
                          "BuildNumber":  "2026.12.11.1197",

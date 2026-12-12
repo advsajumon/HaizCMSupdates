@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.98",
-    "client_version":  "1.1.59",
-    "release_date":  "2026-12-11 15:59",
+    "version":  "1.1.99",
+    "client_version":  "1.1.60",
+    "release_date":  "2026-12-12 10:08",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "4fd9de8ef47e20afd53ffe658784a46166940c256dda29a900aeeeb3809354da",
-    "file_size":  47936664,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS45OCIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTEgMTU6NTkiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjRmZDlkZThlZjQ3ZTIwYWZkNTNmZmU2NTg3ODRhNDYxNjY5NDBjMjU2ZGRhMjlhOTAwYWVlZWIzODA5MzU0ZGEiLCJmaWxlX3NpemUiOjQ3OTM2NjY0fQ.xs24vkymW4jjFm-gTvvnAcW0VflunhTkDvkBIulDuRSgoI6235sGAWA1frQ4NwVkKeqnlfZnrEPJ3t4PrRnTBw",
-    "release_notes":  "- Eliminated Protected host Code -106 / HR=0x800700E1 AV false positive via hex-encoded threat rule storage in Haiz.Shared.dll"
+    "sha256":  "83fc36e9479a8efafeb7ab050d872dd34458f43d7e44a9f8fbbc6bbfdd0cbb28",
+    "file_size":  48041624,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS45OSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTIgMTA6MDgiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjgzZmMzNmU5NDc5YThlZmFmZWI3YWIwNTBkODcyZGQzNDQ1OGY0M2Q3ZTQ0YTlmOGZiYmM2YmJmZGQwY2JiMjgiLCJmaWxlX3NpemUiOjQ4MDQxNjI0fQ.LugL03sr749Q_2cVulxjebg8AEI0W0HJYEbmpm0q1eP0qdDCgu9yGq7wZCJpKGkpKW7BoBWaIGlneB00x0QbBA",
+    "release_notes":  "- Added Remote Client PC and Local Server all-in-one target switching in Data Recovery Studio"
 }
