@@ -1,11 +1,11 @@
 {
     "version":  "2.1",
-    "client_version":  "2.1",
-    "release_date":  "2026-12-16 12:35",
+    "client_version":  "20.1",
+    "release_date":  "2026-12-16 12:57",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "695d83aadd3ea2475e8379871478936e189913b78b75250667b7c1b0a084aa7e",
-    "file_size":  48128152,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjIuMSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTYgMTI6MzUiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjY5NWQ4M2FhZGQzZWEyNDc1ZTgzNzk4NzE0Nzg5MzZlMTg5OTEzYjc4Yjc1MjUwNjY3YjdjMWIwYTA4NGFhN2UiLCJmaWxlX3NpemUiOjQ4MTI4MTUyfQ.KC8FG2VlpNplAcNC6wG2spnTcv_hWvrcjuLAb26zX64SKZitjQ0k-4y7nwfPQFLJlELM9vl-mu2x5Om3_NdJAQ",
-    "release_notes":  "- Series-2 sequential versioning (v2.1..v2.100 -\u003e v3.0) and date-free Software Update catalog\n- ECDH P-256 + HKDF-SHA256 + AES-256-GCM encrypted TCP wire protocol (HZE2) with pre-2.1 compatibility\n- 64x64 Dirty-Rect JPEG tile delta screen streaming (HZD2) and jitter-free Camera/Media recording timers\n- Legacy Windows XP/7/8/8.1 .NET 4.0 agent refactored to native Win32/WMI (zero PowerShell spawns)\n- Active Directory / Intune GPO silent headless installer CLI (/quiet --role --server --port --group --dry-run)\n- Cross-platform Linux/macOS parity plus Windows built-in winsqlite3 WAL fleet database\n- Enterprise RBAC + SQLite Audit Log, Scheduled/Threshold Automation, Multi-PC Bulk Patch Deploy \u0026 Batch Terminal\n- Browser Web Admin Console, Executive PDF 1.4 Reports, Hardware Asset Change Diff, Alerts \u0026 Topology Map"
+    "sha256":  "095500507dcfbb080adb7d88185ba6406497d95abae405cb0737f3753f55eccc",
+    "file_size":  48131224,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjIuMSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTYgMTI6NTciLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjA5NTUwMDUwN2RjZmJiMDgwYWRiN2Q4ODE4NWJhNjQwNjQ5N2Q5NWFiYWU0MDVjYjA3MzdmMzc1M2Y1NWVjY2MiLCJmaWxlX3NpemUiOjQ4MTMxMjI0fQ.MqEHjXlaLMyp85fSekHVgwJI3OW7Dx_KHTCcsjYl0fUCgqkUymOcny7JbS8j8GjgTN0Il8nrBAGyWj7CMTvrCg",
+    "release_notes":  "- Distinct Server (v2.1..v2.100 -\u003e v3.0) and Client (v20.1..v20.100 -\u003e v21.0 / v20.1-legacy) versioning + date-free catalog\n- ECDH P-256 + HKDF-SHA256 + AES-256-GCM encrypted TCP wire protocol (HZE2) with pre-2.1 compatibility\n- 64x64 Dirty-Rect JPEG tile delta screen streaming (HZD2) and jitter-free Camera/Media recording timers\n- Legacy Windows XP/7/8/8.1 .NET 4.0 agent refactored to native Win32/WMI (zero PowerShell spawns)\n- Active Directory / Intune GPO silent headless installer CLI (/quiet --role --server --port --group --dry-run)\n- Cross-platform Linux/macOS parity plus Windows built-in winsqlite3 WAL fleet database\n- Enterprise RBAC + SQLite Audit Log, Scheduled/Threshold Automation, Multi-PC Bulk Patch Deploy \u0026 Batch Terminal\n- Browser Web Admin Console, Executive PDF 1.4 Reports, Hardware Asset Change Diff, Alerts \u0026 Topology Map"
 }
