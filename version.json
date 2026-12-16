@@ -1,11 +1,11 @@
 {
-    "version":  "2.1",
+    "version":  "2.2",
     "client_version":  "20.2",
-    "release_date":  "2026-12-16 14:10",
+    "release_date":  "2026-12-16 14:30",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "4e655e7acc3b1a4fa4e241e29672a32ac927e677f650c6dbbe4d095ae7dd5c06",
-    "file_size":  48195736,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjIuMSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTYgMTQ6MTAiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjRlNjU1ZTdhY2MzYjFhNGZhNGUyNDFlMjk2NzJhMzJhYzkyN2U2NzdmNjUwYzZkYmJlNGQwOTVhZTdkZDVjMDYiLCJmaWxlX3NpemUiOjQ4MTk1NzM2fQ.r6-Tt_JFtFkbPmUkwpOTQGjUyzkZZOp6fgI4cPbmbZeu2nq0kVwKS374udq8TfqJo4KkTx44mVZDYP_ZdM-SDw",
-    "release_notes":  "- Added Managed Switch Credentials Vault (Windows DPAPI encrypted passwords \u0026 SNMP communities) with Web UI / SSH / CLI config helpers"
+    "sha256":  "be48d9a39cde3a2bab5e12bdcb77f67a62f2052cf9430d42c7da749ff365226a",
+    "file_size":  48197784,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjIuMiIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTYgMTQ6MzAiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6ImJlNDhkOWEzOWNkZTNhMmJhYjVlMTJiZGNiNzdmNjdhNjJmMjA1MmNmOTQzMGQ0MmM3ZGE3NDlmZjM2NTIyNmEiLCJmaWxlX3NpemUiOjQ4MTk3Nzg0fQ.BQN9ULEUlfUfepVh1Wl4XoMPOJ8_gqbJ202o6uG6f6jkugqiOslI283EQ2leDPgDthikfcSQKecK5MDxaPKVDg",
+    "release_notes":  "- Server Version Updated to v2.2 (with distinct Client v20.2 / v20.2-legacy builds across UI, Setup \u0026 Catalog)\n- Add Workstation Dialog (Single \u0026 Batch): Removed pre-filled default IP addresses; fields now start clean with empty IPv4/IPv6/Host prompts and input validation\n- NetOps IP Scanner Suite: Managed Switch Vault (DPAPI), Multi-Switch SNMP Path Tracer, Ping Watchdog Sparklines, Inspector Tracert, Rogue DHCP \u0026 TLS Audit\n- Legacy OTA Zero-Race Swap Fix, Auto Legacy Fallback, Gateway Telemetry \u0026 3-Sample Packet Loss Diagnostics"
 }
