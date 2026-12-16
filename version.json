@@ -1,11 +1,11 @@
 {
     "version":  "2.1",
     "client_version":  "20.2",
-    "release_date":  "2026-12-16 13:40",
+    "release_date":  "2026-12-16 14:10",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "459e9c8f71bb591bb29d51cfc29077ce128e81e786326ebab4ef4da849977cd0",
-    "file_size":  48138392,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjIuMSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTYgMTM6NDAiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjQ1OWU5YzhmNzFiYjU5MWJiMjlkNTFjZmMyOTA3N2NlMTI4ZTgxZTc4NjMyNmViYWI0ZWY0ZGE4NDk5NzdjZDAiLCJmaWxlX3NpemUiOjQ4MTM4MzkyfQ.Y8_YKJig3Gy4EhSg_VlA-8tqm1NkTWkV81GPqb7dFzqraEXcgl7IyZARgaPn9H2KZ-E1Ph5l-L0AaC-RICKdDQ",
-    "release_notes":  "- Fixed pre-20.2 legacy .part file lock race via single-chunk LegacySetup streaming + in-memory locked ThreadPool reassembly + automatic ota.b64/decode.vbs fallback"
+    "sha256":  "4e655e7acc3b1a4fa4e241e29672a32ac927e677f650c6dbbe4d095ae7dd5c06",
+    "file_size":  48195736,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjIuMSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTYgMTQ6MTAiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjRlNjU1ZTdhY2MzYjFhNGZhNGUyNDFlMjk2NzJhMzJhYzkyN2U2NzdmNjUwYzZkYmJlNGQwOTVhZTdkZDVjMDYiLCJmaWxlX3NpemUiOjQ4MTk1NzM2fQ.r6-Tt_JFtFkbPmUkwpOTQGjUyzkZZOp6fgI4cPbmbZeu2nq0kVwKS374udq8TfqJo4KkTx44mVZDYP_ZdM-SDw",
+    "release_notes":  "- Added Managed Switch Credentials Vault (Windows DPAPI encrypted passwords \u0026 SNMP communities) with Web UI / SSH / CLI config helpers"
 }
