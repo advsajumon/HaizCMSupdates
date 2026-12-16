@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.102",
-    "client_version":  "1.1.63",
-    "release_date":  "2026-12-12 13:13",
+    "version":  "2.1",
+    "client_version":  "2.1",
+    "release_date":  "2026-12-16 12:35",
     "channel":  "Official Enterprise Stable",
     "download_url":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
-    "sha256":  "d7e6e07d4d586b1f3a25979dc154b646ab1ee70a4ce9121b631cf916dec5d6b4",
-    "file_size":  48057496,
-    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjEuMS4xMDIiLCJyZWxlYXNlX2RhdGUiOiIyMDI2LTEyLTEyIDEzOjEzIiwiZG93bmxvYWRfdXJsIjoiaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2FkdnNhanVtb24vSGFpekNNU3VwZGF0ZXMvbWFpbi9IYWl6Lkluc3RhbGxlci5leGUiLCJzaGEyNTYiOiJkN2U2ZTA3ZDRkNTg2YjFmM2EyNTk3OWRjMTU0YjY0NmFiMWVlNzBhNGNlOTEyMWI2MzFjZjkxNmRlYzVkNmI0IiwiZmlsZV9zaXplIjo0ODA1NzQ5Nn0.txl1og-Q1M8DztsmhTpRYk_FxebhKVJfK2xXIzZuVDY3wLIvvRG4Bmu1jwYNPiQSaD_wo0WYzXae4dbmRfiqBw",
-    "release_notes":  "- Distinct vector icons \u0026 colors per Group depth (Main Group, Sub-Group, Additional Nested Sub-Group Level 2/3/4+) across Sidebar Tree, Group Dropdown Filter, and Move-to-Group menu"
+    "sha256":  "695d83aadd3ea2475e8379871478936e189913b78b75250667b7c1b0a084aa7e",
+    "file_size":  48128152,
+    "manifest_sig":  "HAIZREL1.eyJ2IjoxLCJ0eXAiOiJSRUxFQVNFIiwidmVyc2lvbiI6IjIuMSIsInJlbGVhc2VfZGF0ZSI6IjIwMjYtMTItMTYgMTI6MzUiLCJkb3dubG9hZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWR2c2FqdW1vbi9IYWl6Q01TdXBkYXRlcy9tYWluL0hhaXouSW5zdGFsbGVyLmV4ZSIsInNoYTI1NiI6IjY5NWQ4M2FhZGQzZWEyNDc1ZTgzNzk4NzE0Nzg5MzZlMTg5OTEzYjc4Yjc1MjUwNjY3YjdjMWIwYTA4NGFhN2UiLCJmaWxlX3NpemUiOjQ4MTI4MTUyfQ.KC8FG2VlpNplAcNC6wG2spnTcv_hWvrcjuLAb26zX64SKZitjQ0k-4y7nwfPQFLJlELM9vl-mu2x5Om3_NdJAQ",
+    "release_notes":  "- Series-2 sequential versioning (v2.1..v2.100 -\u003e v3.0) and date-free Software Update catalog\n- ECDH P-256 + HKDF-SHA256 + AES-256-GCM encrypted TCP wire protocol (HZE2) with pre-2.1 compatibility\n- 64x64 Dirty-Rect JPEG tile delta screen streaming (HZD2) and jitter-free Camera/Media recording timers\n- Legacy Windows XP/7/8/8.1 .NET 4.0 agent refactored to native Win32/WMI (zero PowerShell spawns)\n- Active Directory / Intune GPO silent headless installer CLI (/quiet --role --server --port --group --dry-run)\n- Cross-platform Linux/macOS parity plus Windows built-in winsqlite3 WAL fleet database\n- Enterprise RBAC + SQLite Audit Log, Scheduled/Threshold Automation, Multi-PC Bulk Patch Deploy \u0026 Batch Terminal\n- Browser Web Admin Console, Executive PDF 1.4 Reports, Hardware Asset Change Diff, Alerts \u0026 Topology Map"
 }

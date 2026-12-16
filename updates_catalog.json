@@ -1,12 +1,29 @@
-﻿{
-    "LatestVersion":  "1.1.102",
-    "LatestClientVersion":  "1.1.63",
+{
+    "LatestVersion":  "2.1",
+    "LatestClientVersion":  "2.1",
     "RepositoryUrl":  "https://github.com/advsajumon/HaizCMSupdates.git",
     "Releases":  [
                      {
+                         "Version":  "2.1",
+                         "BuildNumber":  "Series 2 (v2.1)",
+                         "Channel":  "Enterprise Stable",
+                         "Title":  "Haiz Enterprise Series 2 — Encrypted Wire, SQLite Fleet DB, RBAC, Automation, Bulk Deploy, Web Admin \u0026 Topology",
+                         "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
+                         "RelativePackagePath":  "Haiz.Installer.exe",
+                         "Changes":  [
+                                         "Series-2 sequential versioning (v2.1..v2.100 -\u003e v3.0) and date-free Software Update catalog",
+                                         "ECDH P-256 + HKDF-SHA256 + AES-256-GCM encrypted TCP wire protocol (HZE2) with pre-2.1 compatibility",
+                                         "64x64 Dirty-Rect JPEG tile delta screen streaming (HZD2) and jitter-free Camera/Media recording timers",
+                                         "Legacy Windows XP/7/8/8.1 .NET 4.0 agent refactored to native Win32/WMI (zero PowerShell spawns)",
+                                         "Active Directory / Intune GPO silent headless installer CLI (/quiet --role --server --port --group --dry-run)",
+                                         "Cross-platform Linux/macOS parity plus Windows built-in winsqlite3 WAL fleet database",
+                                         "Enterprise RBAC + SQLite Audit Log, Scheduled/Threshold Automation, Multi-PC Bulk Patch Deploy \u0026 Batch Terminal",
+                                         "Browser Web Admin Console, Executive PDF 1.4 Reports, Hardware Asset Change Diff, Alerts \u0026 Topology Map"
+                                     ]
+                     },
+                     {
                          "Version":  "1.1.102",
-                         "BuildNumber":  "2026.12.12.11102",
-                         "ReleaseDate":  "2026-12-12",
+                         "BuildNumber":  "Series 1 (v1.1.102)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Multi-Depth Group Icons, Scrollable Group Dropdown, Group Rename Fix \u0026 Zero-Flicker Wall",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -17,8 +34,7 @@
                      },
                      {
                          "Version":  "1.1.101",
-                         "BuildNumber":  "2026.12.12.11101",
-                         "ReleaseDate":  "2026-12-12",
+                         "BuildNumber":  "Series 1 (v1.1.101)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -29,8 +45,7 @@
                      },
                      {
                          "Version":  "1.1.100",
-                         "BuildNumber":  "2026.12.12.11100",
-                         "ReleaseDate":  "2026-12-12",
+                         "BuildNumber":  "Series 1 (v1.1.100)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -41,8 +56,7 @@
                      },
                      {
                          "Version":  "1.1.99",
-                         "BuildNumber":  "2026.12.12.1199",
-                         "ReleaseDate":  "2026-12-12",
+                         "BuildNumber":  "Series 1 (v1.1.99)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Haiz Data \u0026 Partition Recovery Studio + Disk Management Bento Wizards",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -53,8 +67,7 @@
                      },
                      {
                          "Version":  "1.1.98",
-                         "BuildNumber":  "2026.12.11.1198",
-                         "ReleaseDate":  "2026-12-11",
+                         "BuildNumber":  "Series 1 (v1.1.98)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Switched Haiz.SetupEngine.x64.exe to launch official Microsoft signed .NET 10 apphost directly via LZMS Resource 904 (no Resource 901 vault)",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -65,8 +78,7 @@
                      },
                      {
                          "Version":  "1.1.97",
-                         "BuildNumber":  "2026.12.11.1197",
-                         "ReleaseDate":  "2026-12-11",
+                         "BuildNumber":  "Series 1 (v1.1.97)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Commit-Pinned Cloud Update Sync, CDN Mismatch \u0026 Truncated Stream Recovery",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -77,8 +89,7 @@
                      },
                      {
                          "Version":  "1.1.96",
-                         "BuildNumber":  "2026.12.11.1196",
-                         "ReleaseDate":  "2026-12-11",
+                         "BuildNumber":  "Series 1 (v1.1.96)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Sidebar Option 3 + K7 ID41206 AV Fix + Protected Host Code -106 Resilient Loader",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -89,8 +100,7 @@
                      },
                      {
                          "Version":  "1.1.95",
-                         "BuildNumber":  "2026.12.11.1195",
-                         "ReleaseDate":  "2026-12-11",
+                         "BuildNumber":  "Series 1 (v1.1.95)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.95: 10GB+ Binary Chunked File Transfer (.haizpart + No-Stall ACK), Media \u0026 Chat Integrated Inside System Data",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -101,8 +111,7 @@
                      },
                      {
                          "Version":  "1.1.94",
-                         "BuildNumber":  "2026.12.10.1194",
-                         "ReleaseDate":  "2026-12-10",
+                         "BuildNumber":  "Series 1 (v1.1.94)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.94: Full-HD 1080p MP4/AVI Screen Recording (12-24 FPS) \u0026 HD Live Camera Studio (Live View + Video Recording + HQ Photo)",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -113,8 +122,7 @@
                      },
                      {
                          "Version":  "1.1.93",
-                         "BuildNumber":  "2026.12.10.1193",
-                         "ReleaseDate":  "2026-12-10",
+                         "BuildNumber":  "Series 1 (v1.1.93)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -125,8 +133,7 @@
                      },
                      {
                          "Version":  "1.1.92",
-                         "BuildNumber":  "2026.12.09.1192",
-                         "ReleaseDate":  "2026-12-09",
+                         "BuildNumber":  "Series 1 (v1.1.92)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -137,8 +144,7 @@
                      },
                      {
                          "Version":  "1.1.91",
-                         "BuildNumber":  "2026.12.09.1191",
-                         "ReleaseDate":  "2026-12-09",
+                         "BuildNumber":  "Series 1 (v1.1.91)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Files Drive Cards \u0026 Disk Icons, Clean Update Center + Full Release Notes, Complete IP Reports \u0026 Colorful Header Icons",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -149,8 +155,7 @@
                      },
                      {
                          "Version":  "1.1.90",
-                         "BuildNumber":  "2026.12.09.1190",
-                         "ReleaseDate":  "2026-12-09",
+                         "BuildNumber":  "Series 1 (v1.1.90)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Pure In-Window Embedded HD RDP + Top Close Header \u0026 Fixed mstscax COM Vtable/DPI Sizing",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -161,8 +166,7 @@
                      },
                      {
                          "Version":  "1.1.89",
-                         "BuildNumber":  "2026.12.09.1189",
-                         "ReleaseDate":  "2026-12-09",
+                         "BuildNumber":  "Series 1 (v1.1.89)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "1-Click Zero-Password Full-Screen HD RDP via Native mstsc \u0026 DPI Physical Scaling",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -173,8 +177,7 @@
                      },
                      {
                          "Version":  "1.1.88",
-                         "BuildNumber":  "2026.12.09.1188",
-                         "ReleaseDate":  "2026-12-09",
+                         "BuildNumber":  "Series 1 (v1.1.88)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Zero-Prompt 1-Click Auto HD RDP via Windows TERMSRV Vault \u0026 DPAPI",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -185,8 +188,7 @@
                      },
                      {
                          "Version":  "1.1.87",
-                         "BuildNumber":  "2026.12.09.1187",
-                         "ReleaseDate":  "2026-12-09",
+                         "BuildNumber":  "Series 1 (v1.1.87)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Legacy LocalSystem OtaStaging Fix, Remote Resolution Switcher, Fill Screen \u0026 Embedded HD RDP",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -197,8 +199,7 @@
                      },
                      {
                          "Version":  "1.1.86",
-                         "BuildNumber":  "2026.12.09.1186",
-                         "ReleaseDate":  "2026-12-09",
+                         "BuildNumber":  "Series 1 (v1.1.86)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Multi-IP Windows Server Auto-Identity Learning, All-IP Handshake \u0026 Firewall Hardening",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -209,8 +210,7 @@
                      },
                      {
                          "Version":  "1.1.85",
-                         "BuildNumber":  "2026.12.09.1185",
-                         "ReleaseDate":  "2026-12-09",
+                         "BuildNumber":  "Series 1 (v1.1.85)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Windows Server 2003-2025 CFA Guard, Zero-Duplicate Client \u0026 Winlogon/CAD Sign-In",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -221,8 +221,7 @@
                      },
                      {
                          "Version":  "1.1.84",
-                         "BuildNumber":  "2026.12.09.1184",
-                         "ReleaseDate":  "2026-12-09",
+                         "BuildNumber":  "Series 1 (v1.1.84)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Haiz Processor Diagnostic Tool \u0026 Haiz Motherboard Diagnostic Tool Studio Suite",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -233,8 +232,7 @@
                      },
                      {
                          "Version":  "1.1.83",
-                         "BuildNumber":  "2026.12.08.1183",
-                         "ReleaseDate":  "2026-12-08",
+                         "BuildNumber":  "Series 1 (v1.1.83)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "IP Scanner True Gateway \u0026 Internet, Notification/Critical Clear + 50-Log Cap + Settings History \u0026 Legacy AV/USB Auto-Guard",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -245,8 +243,7 @@
                      },
                      {
                          "Version":  "1.1.82",
-                         "BuildNumber":  "2026.12.08.1182",
-                         "ReleaseDate":  "2026-12-08",
+                         "BuildNumber":  "Series 1 (v1.1.82)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.82 Remote Keyboard Fix, Active Client Antivirus \u0026 Sleep Sync Across All Windows",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -257,8 +254,7 @@
                      },
                      {
                          "Version":  "1.1.81",
-                         "BuildNumber":  "2026.12.08.1181",
-                         "ReleaseDate":  "2026-12-08",
+                         "BuildNumber":  "Series 1 (v1.1.81)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.81: Version Display on Login, Old-Password Reset, Streamlined Change Password \u0026 Code Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -269,8 +265,7 @@
                      },
                      {
                          "Version":  "1.1.80",
-                         "BuildNumber":  "2026.12.08.1180",
-                         "ReleaseDate":  "2026-12-08",
+                         "BuildNumber":  "Series 1 (v1.1.80)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Apple-Glass Splash \u0026 Admin Login, Auto Login, Forgot/Change Password, Header Admin Menu \u0026 Hardened Code Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -281,8 +276,7 @@
                      },
                      {
                          "Version":  "1.1.79",
-                         "BuildNumber":  "2026.12.08.1179",
-                         "ReleaseDate":  "2026-12-08",
+                         "BuildNumber":  "Series 1 (v1.1.79)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.79: Win8.1 Session/Ctrl+Alt+Del Overhaul, Legacy Security Studio UI, 10GB Transfer Progress, SysInfo OS \u0026 RAM/Disk Cleanup",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -293,8 +287,7 @@
                      },
                      {
                          "Version":  "1.1.78",
-                         "BuildNumber":  "2026.12.07.1178",
-                         "ReleaseDate":  "2026-12-07",
+                         "BuildNumber":  "Series 1 (v1.1.78)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.78: Left Sidebar Group Dropdown \u0026 Strict Server-Host Client Block",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -305,8 +298,7 @@
                      },
                      {
                          "Version":  "1.1.77",
-                         "BuildNumber":  "2026.12.07.1177",
-                         "ReleaseDate":  "2026-12-07",
+                         "BuildNumber":  "Series 1 (v1.1.77)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.77: Zero-Lag Legacy Client (Win XP/7/8/8.1), Full Win10/11 Parity, Zero Blue Screen \u0026 Auto-Paused Haiz Security",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -317,8 +309,7 @@
                      },
                      {
                          "Version":  "1.1.76",
-                         "BuildNumber":  "2026.12.07.1176",
-                         "ReleaseDate":  "2026-12-07",
+                         "BuildNumber":  "Series 1 (v1.1.76)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.76: Main Group \u0026 Sub-Group Hierarchy, Home Wall Groups, Wall Context Menu, IP Gateway/Internet \u0026 Zero-Flicker UI",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -329,8 +320,7 @@
                      },
                      {
                          "Version":  "1.1.75",
-                         "BuildNumber":  "2026.12.07.1175",
-                         "ReleaseDate":  "2026-12-07",
+                         "BuildNumber":  "Series 1 (v1.1.75)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.75: Win7/8/8.1 Full Stealth Background Parity (Zero Desktop Shortcut/Tray) \u0026 Client Control Panel Hygiene",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -341,8 +331,7 @@
                      },
                      {
                          "Version":  "1.1.74",
-                         "BuildNumber":  "2026.12.07.1174",
-                         "ReleaseDate":  "2026-12-07",
+                         "BuildNumber":  "Series 1 (v1.1.74)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Windows 7/8 Winlogon Return-to-Login Guard \u0026 Separate Haiz Security Antivirus Uninstaller",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -353,8 +342,7 @@
                      },
                      {
                          "Version":  "1.1.73",
-                         "BuildNumber":  "2026.12.07.1173",
-                         "ReleaseDate":  "2026-12-07",
+                         "BuildNumber":  "Series 1 (v1.1.73)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Client Uninstall Stealth Guard, Data Recovery inside System Data and Haiz Media Recording Studio",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -367,8 +355,7 @@
                      },
                      {
                          "Version":  "1.1.72",
-                         "BuildNumber":  "2026.12.07.1172",
-                         "ReleaseDate":  "2026-12-07",
+                         "BuildNumber":  "Series 1 (v1.1.72)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Haiz Storage Studio Bento Redesign and False Update Badge Fix",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -379,8 +366,7 @@
                      },
                      {
                          "Version":  "1.1.71",
-                         "BuildNumber":  "2026.12.07.1171",
-                         "ReleaseDate":  "2026-12-07",
+                         "BuildNumber":  "Series 1 (v1.1.71)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Colorful Top Navigation, Smart Floating Chat and Remote Disk Management Suite",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -391,8 +377,7 @@
                      },
                      {
                          "Version":  "1.1.70",
-                         "BuildNumber":  "2026.12.05.1170",
-                         "ReleaseDate":  "2026-12-05",
+                         "BuildNumber":  "Series 1 (v1.1.70)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Task Manager Performance Physical NIC Filter \u0026 Duplicate Ethernet Cleanup",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -403,8 +388,7 @@
                      },
                      {
                          "Version":  "1.1.69",
-                         "BuildNumber":  "2026.12.05.1169",
-                         "ReleaseDate":  "2026-12-05",
+                         "BuildNumber":  "Series 1 (v1.1.69)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Remote Win11 Task Manager, Windows Services Console, Critical Hardware Warnings \u0026 Iconic UI",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -415,8 +399,7 @@
                      },
                      {
                          "Version":  "1.1.68",
-                         "BuildNumber":  "2026.12.05.1168",
-                         "ReleaseDate":  "2026-12-05",
+                         "BuildNumber":  "Series 1 (v1.1.68)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Modernized Apple-Style Gradient Icons \u0026 Strict Windows Control Panel Network Adapter Filtering",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -427,8 +410,7 @@
                      },
                      {
                          "Version":  "1.1.67",
-                         "BuildNumber":  "2026.12.05.1167",
-                         "ReleaseDate":  "2026-12-05",
+                         "BuildNumber":  "Series 1 (v1.1.67)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Unlimited Streaming File Transfers, Network Connections IPv4 Editor, Device Driver Wizard \u0026 Zero-Flicker Activity View",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -439,8 +421,7 @@
                      },
                      {
                          "Version":  "1.1.66",
-                         "BuildNumber":  "2026.12.05.1166",
-                         "ReleaseDate":  "2026-12-05",
+                         "BuildNumber":  "Series 1 (v1.1.66)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Windows Server Console Session Persistence, Startup/Uninstall Hygiene \u0026 Classic Win7/8 Remote Control Suite",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -451,8 +432,7 @@
                      },
                      {
                          "Version":  "1.1.65",
-                         "BuildNumber":  "2026.12.05.1165",
-                         "ReleaseDate":  "2026-12-05",
+                         "BuildNumber":  "Series 1 (v1.1.65)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.65 Enterprise Reliability: Strict Server Lock, Error \u0026 Fix Engine (0..15841), White Screen \u0026 Freeze Fix, Bluetooth Unblock \u0026 Modern System Control UI",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -463,8 +443,7 @@
                      },
                      {
                          "Version":  "1.1.64",
-                         "BuildNumber":  "2026.12.04.1164",
-                         "ReleaseDate":  "2026-12-04",
+                         "BuildNumber":  "Series 1 (v1.1.64)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "PDF False-Positive Fix, Apple Glass Security Toast, Strict Manual Add Gate \u0026 New Client Alerts",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -475,8 +454,7 @@
                      },
                      {
                          "Version":  "1.1.63",
-                         "BuildNumber":  "2026.12.04.1163",
-                         "ReleaseDate":  "2026-12-04",
+                         "BuildNumber":  "Series 1 (v1.1.63)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Haiz Studio Light Update \u0026 License UI, Fleet Backup \u0026 Offline Reason Logs",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -487,8 +465,7 @@
                      },
                      {
                          "Version":  "1.1.62",
-                         "BuildNumber":  "2026.12.04.1162",
-                         "ReleaseDate":  "2026-12-04",
+                         "BuildNumber":  "Series 1 (v1.1.62)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Server Console Logon Handoff, Ctrl+Alt+Del SAS, Zero-Flicker Users UI, Brand App Icons \u0026 Anti-Downgrade",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -499,8 +476,7 @@
                      },
                      {
                          "Version":  "1.1.61",
-                         "BuildNumber":  "2026.12.04.1161",
-                         "ReleaseDate":  "2026-12-04",
+                         "BuildNumber":  "Series 1 (v1.1.61)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Server RDP Window Compositor, High-FPS Live Viewer, Hard Wi-Fi/BT Locks, Hardware Connect Bell \u0026 Server 2008 R2-2025 Multi-Server Sync",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -511,8 +487,7 @@
                      },
                      {
                          "Version":  "1.1.60",
-                         "BuildNumber":  "2026.12.04.1160",
-                         "ReleaseDate":  "2026-12-04",
+                         "BuildNumber":  "Series 1 (v1.1.60)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Server OS 2019/2022 Zero-Offline RDP \u0026 Universal All-Windows OTA Client Push",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -523,8 +498,7 @@
                      },
                      {
                          "Version":  "1.1.59",
-                         "BuildNumber":  "2026.12.04.1159",
-                         "ReleaseDate":  "2026-12-04",
+                         "BuildNumber":  "Series 1 (v1.1.59)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Legacy Win7/8.1 Client OTA, AV Build Cache Filter, User \u0026 Device Right-Click Controls",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -535,8 +509,7 @@
                      },
                      {
                          "Version":  "1.1.58",
-                         "BuildNumber":  "2026.12.04.1158",
-                         "ReleaseDate":  "2026-12-04",
+                         "BuildNumber":  "Series 1 (v1.1.58)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Public HaizCMSupdates Cloud Feed \u0026 Server-Only Silent Update Sync",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/HaizCMSupdates/main/Haiz.Installer.exe",
@@ -547,8 +520,7 @@
                      },
                      {
                          "Version":  "1.1.57",
-                         "BuildNumber":  "2026.12.04.1157",
-                         "ReleaseDate":  "2026-12-04",
+                         "BuildNumber":  "Series 1 (v1.1.57)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "System Control (USB/Wi-Fi/BT Block, Windows Accounts, 3-Month Max-5 Restore) \u0026 Compact Menus",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -559,8 +531,7 @@
                      },
                      {
                          "Version":  "1.1.56",
-                         "BuildNumber":  "2026.12.04.1156",
-                         "ReleaseDate":  "2026-12-04",
+                         "BuildNumber":  "Series 1 (v1.1.56)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "System Data App Duration \u0026 Visited Website Activity Tracker",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -571,8 +542,7 @@
                      },
                      {
                          "Version":  "1.1.55",
-                         "BuildNumber":  "2026.12.03.1155",
-                         "ReleaseDate":  "2026-12-03",
+                         "BuildNumber":  "Series 1 (v1.1.55)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Edit Workstation Old Slave Password View \u0026 Eye Toggle",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -583,8 +553,7 @@
                      },
                      {
                          "Version":  "1.1.54",
-                         "BuildNumber":  "2026.12.03.1154",
-                         "ReleaseDate":  "2026-12-03",
+                         "BuildNumber":  "Series 1 (v1.1.54)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -595,8 +564,7 @@
                      },
                      {
                          "Version":  "1.1.53",
-                         "BuildNumber":  "2026.12.03.1153",
-                         "ReleaseDate":  "2026-12-03",
+                         "BuildNumber":  "Series 1 (v1.1.53)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -607,8 +575,7 @@
                      },
                      {
                          "Version":  "1.1.52",
-                         "BuildNumber":  "2026.12.03.1152",
-                         "ReleaseDate":  "2026-12-03",
+                         "BuildNumber":  "Series 1 (v1.1.52)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Signed All-Windows Zero-False-Positive Build, Clean SetupCache \u0026 Live Ransomware Auto-Intercept + Rollback",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -619,8 +586,7 @@
                      },
                      {
                          "Version":  "1.1.51",
-                         "BuildNumber":  "2026.12.03.1151",
-                         "ReleaseDate":  "2026-12-03",
+                         "BuildNumber":  "Series 1 (v1.1.51)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Windows 8.1 Unified 6-Step Installer, In-Use File Lock Fix \u0026 Strict Antivirus/Client Password Separation",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -631,8 +597,7 @@
                      },
                      {
                          "Version":  "1.1.50",
-                         "BuildNumber":  "2026.12.03.1150",
-                         "ReleaseDate":  "2026-12-03",
+                         "BuildNumber":  "Series 1 (v1.1.50)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.50 Zero-Offline Post-Sign-In Handoff \u0026 Fleet-Wide Windows OS Setup/Backup Prompt Cleaner (Client v1.1.21)",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -643,8 +608,7 @@
                      },
                      {
                          "Version":  "1.1.49",
-                         "BuildNumber":  "2026.12.03.1149",
-                         "ReleaseDate":  "2026-12-03",
+                         "BuildNumber":  "Series 1 (v1.1.49)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Removed \u0027No Workstations in Current View\u0027 Banner + Light Purple Selected Workstation Sidebar Highlight",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -655,8 +619,7 @@
                      },
                      {
                          "Version":  "1.1.48",
-                         "BuildNumber":  "2026.12.03.1148",
-                         "ReleaseDate":  "2026-12-03",
+                         "BuildNumber":  "Series 1 (v1.1.48)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Single Universal All-Windows EXE (XP / Vista / 7 / 8 / 8.1 / 10 / 11 x86 \u0026 x64) + Clean 3-OS Export Folder",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -667,8 +630,7 @@
                      },
                      {
                          "Version":  "1.1.47",
-                         "BuildNumber":  "2026.12.03.1147",
-                         "ReleaseDate":  "2026-12-03",
+                         "BuildNumber":  "Series 1 (v1.1.47)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Next-Gen HaizAV 5 Superpowers: AMSI/LOLBin Guard, 1-Click Ransomware Rollback, LAN \u003c2s Threat Share, Idle CPU\u003c15% Scan \u0026 Memory/Credential Guard",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -679,8 +641,7 @@
                      },
                      {
                          "Version":  "1.1.46",
-                         "BuildNumber":  "2026.12.03.1146",
-                         "ReleaseDate":  "2026-12-03",
+                         "BuildNumber":  "Series 1 (v1.1.46)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "HaizVPN Traffic Shield, Haiz Cyber-Defense Framework, Server Per-Client AV Block, Win7/8 Zero-UCRT Fix \u0026 Universal Multi-OS Export",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -691,8 +652,7 @@
                      },
                      {
                          "Version":  "1.1.45",
-                         "BuildNumber":  "2026.12.03.1145",
-                         "ReleaseDate":  "2026-12-03",
+                         "BuildNumber":  "Series 1 (v1.1.45)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Haiz Security Modern UI, Live ECG Heartbeat \u0026 Zero-Freeze Engine",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -703,8 +663,7 @@
                      },
                      {
                          "Version":  "1.1.44",
-                         "BuildNumber":  "2026.12.02.1144",
-                         "ReleaseDate":  "2026-12-02",
+                         "BuildNumber":  "Series 1 (v1.1.44)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Archive \u0026 Disc Image Safe USB Copy Guard, Server-Only CLIENTS Compact Matrix, and Extended Pause Protection Menu",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -715,8 +674,7 @@
                      },
                      {
                          "Version":  "1.1.43",
-                         "BuildNumber":  "2026.12.02.1143",
-                         "ReleaseDate":  "2026-12-02",
+                         "BuildNumber":  "Series 1 (v1.1.43)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Multi-Server Zero-Flicker Engine, Locked 1ms Live Screen Sync, Centralized Client Password Sync, Board \u0026 BIOS Health, and Auto-Detect USB File Recovery",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -727,8 +685,7 @@
                      },
                      {
                          "Version":  "1.1.42",
-                         "BuildNumber":  "2026.12.02.1142",
-                         "ReleaseDate":  "2026-12-02",
+                         "BuildNumber":  "Series 1 (v1.1.42)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Antigravity \u0026 Legitimate Electron/App Exclusion Fix + Security Pause Password Reset (admin123)",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -739,8 +696,7 @@
                      },
                      {
                          "Version":  "1.1.41",
-                         "BuildNumber":  "2026.12.02.1141",
-                         "ReleaseDate":  "2026-12-02",
+                         "BuildNumber":  "Series 1 (v1.1.41)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "License JSON Obfuscar Fix, Smart Auto-Pilot AV \u0026 CLIENTS Matrix, CPU-Z Hardware Telemetry \u0026 Cross-Location Server Update Relay",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -751,8 +707,7 @@
                      },
                      {
                          "Version":  "1.1.40",
-                         "BuildNumber":  "2026.12.01.1140",
-                         "ReleaseDate":  "2026-12-01",
+                         "BuildNumber":  "Series 1 (v1.1.40)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Smart On-Open Folder Shield, USB Auto-Scan, Open-Source DB \u0026 Clean Live Wall",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -763,8 +718,7 @@
                      },
                      {
                          "Version":  "1.1.39",
-                         "BuildNumber":  "2026.12.01.1139",
-                         "ReleaseDate":  "2026-12-01",
+                         "BuildNumber":  "Series 1 (v1.1.39)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.39 - FolderVirus AI, Zero Hangul, Instant Live Sync, Server Key Gate, Real AdBlock PAC \u0026 VPN Exit Verify",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -775,8 +729,7 @@
                      },
                      {
                          "Version":  "1.1.38",
-                         "BuildNumber":  "2026.12.01.1138",
-                         "ReleaseDate":  "2026-12-01",
+                         "BuildNumber":  "Series 1 (v1.1.38)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Legacy Client Auto-Recovery OTA, Stronger CPU-Throttled HaizAV, Explorer Right-Click Scan, Live Scan Process UI \u0026 Control Panel Uninstaller",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -787,8 +740,7 @@
                      },
                      {
                          "Version":  "1.1.37",
-                         "BuildNumber":  "2026.12.01.1137",
-                         "ReleaseDate":  "2026-12-01",
+                         "BuildNumber":  "Series 1 (v1.1.37)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Accurate IP Scanner Versions, Row Push Update Error Popup, Quiet Status Bar, System Data \u0026 Live Events Logs",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -799,8 +751,7 @@
                      },
                      {
                          "Version":  "1.1.36",
-                         "BuildNumber":  "2026.12.01.1136",
-                         "ReleaseDate":  "2026-12-01",
+                         "BuildNumber":  "Series 1 (v1.1.36)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -811,8 +762,7 @@
                      },
                      {
                          "Version":  "1.1.35",
-                         "BuildNumber":  "2026.11.30.1135",
-                         "ReleaseDate":  "2026-11-30",
+                         "BuildNumber":  "Series 1 (v1.1.35)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -823,8 +773,7 @@
                      },
                      {
                          "Version":  "1.1.34",
-                         "BuildNumber":  "2026.11.30.1134",
-                         "ReleaseDate":  "2026-11-30",
+                         "BuildNumber":  "Series 1 (v1.1.34)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Single-Use Key Consumption Lock, Strict 1-Machine HWID Enforcement \u0026 Auto-Clearing Activation UI",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -835,8 +784,7 @@
                      },
                      {
                          "Version":  "1.1.33",
-                         "BuildNumber":  "2026.11.30.1133",
-                         "ReleaseDate":  "2026-11-30",
+                         "BuildNumber":  "Series 1 (v1.1.33)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Strict Custom Seat Cap (10-10000+ Live Screens), Anti-Bypass Monotonic Grace \u0026 Auto-Decoding HaizKeyGen",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -847,8 +795,7 @@
                      },
                      {
                          "Version":  "1.1.32",
-                         "BuildNumber":  "2026.11.30.1132",
-                         "ReleaseDate":  "2026-11-30",
+                         "BuildNumber":  "Series 1 (v1.1.32)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Pure Haiz Native Ed25519 Licensing (HAIZ/HAIZ2/HAIZREQ), Company Save Flow \u0026 Dedicated HaizKeyGen",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -859,8 +806,7 @@
                      },
                      {
                          "Version":  "1.1.31",
-                         "BuildNumber":  "2026.11.30.1131",
-                         "ReleaseDate":  "2026-11-30",
+                         "BuildNumber":  "Series 1 (v1.1.31)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "4-Layer Native C++ Encrypted PE Host, Obfuscar IL Protection \u0026 Runtime Memory Lock",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -871,8 +817,7 @@
                      },
                      {
                          "Version":  "1.1.30",
-                         "BuildNumber":  "2026.11.30.1130",
-                         "ReleaseDate":  "2026-11-30",
+                         "BuildNumber":  "Series 1 (v1.1.30)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "StarSoft Ed25519 Licensing, Software Update Center (haiz_updates) \u0026 Zero-Flicker Live Wall",
                          "PackageUrl":  "https://raw.githubusercontent.com/advsajumon/Haiz/main/haiz_updates/Haiz.Installer.exe",
@@ -883,8 +828,7 @@
                      },
                      {
                          "Version":  "1.1.29",
-                         "BuildNumber":  "2026.11.30.1129",
-                         "ReleaseDate":  "2026-11-30",
+                         "BuildNumber":  "Series 1 (v1.1.29)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Haiz Installer In-Use File Lock Auto-Unlock \u0026 NTFS Atomic Rename Upgrade",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.29/Haiz.Installer.exe",
@@ -895,8 +839,7 @@
                      },
                      {
                          "Version":  "1.1.28",
-                         "BuildNumber":  "2026.11.30.1128",
-                         "ReleaseDate":  "2026-11-30",
+                         "BuildNumber":  "Series 1 (v1.1.28)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Separate Client v1.1.1 Series, IP Scanner Client/Server Version Columns, Haiz Security Anti-Flicker Fix, Fast 60 FPS Live Stream \u0026 Haiz Installer Password Gate",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.28/Haiz.Installer.exe",
@@ -911,8 +854,7 @@
                      },
                      {
                          "Version":  "1.1.27",
-                         "BuildNumber":  "2026.11.27.1127",
-                         "ReleaseDate":  "2026-11-27",
+                         "BuildNumber":  "Series 1 (v1.1.27)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Separate Mic \u0026 Audio Viewer Toggles, 1,586 MalwareDB Auto-Delete Hashes \u0026 Combined TM5+MemTest86 RAM Health Suite",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.27/Haiz.UniversalInstaller.exe",
@@ -925,8 +867,7 @@
                      },
                      {
                          "Version":  "1.1.26",
-                         "BuildNumber":  "2026.11.27.1126",
-                         "ReleaseDate":  "2026-11-27",
+                         "BuildNumber":  "Series 1 (v1.1.26)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Live UAC Yes/No Streaming, Elevated Installer Click Privilege \u0026 Native RDP Copy-Paste Sync",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.26/Haiz.UniversalInstaller.exe",
@@ -937,8 +878,7 @@
                      },
                      {
                          "Version":  "1.1.25",
-                         "BuildNumber":  "2026.11.27.1125",
-                         "ReleaseDate":  "2026-11-27",
+                         "BuildNumber":  "Series 1 (v1.1.25)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Zero-Flicker 1920x1080 Remote Viewer, Duplicate-Socket Lockout \u0026 Redesigned Disk Health Color View",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.25/Haiz.UniversalInstaller.exe",
@@ -949,8 +889,7 @@
                      },
                      {
                          "Version":  "1.1.24",
-                         "BuildNumber":  "2026.11.27.1124",
-                         "ReleaseDate":  "2026-11-27",
+                         "BuildNumber":  "Series 1 (v1.1.24)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Live Wall Canonical Session Frame Binding Fix \u0026 Clean Workstation List",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.24/Haiz.UniversalInstaller.exe",
@@ -961,8 +900,7 @@
                      },
                      {
                          "Version":  "1.1.23",
-                         "BuildNumber":  "2026.11.27.1123",
-                         "ReleaseDate":  "2026-11-27",
+                         "BuildNumber":  "Series 1 (v1.1.23)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "High-Speed Native Telemetry, Max Burst 1ms Default, Crisp HD \u0026 Manual-Add Whitelist",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.23/Haiz.UniversalInstaller.exe",
@@ -973,8 +911,7 @@
                      },
                      {
                          "Version":  "1.1.22",
-                         "BuildNumber":  "2026.11.27.1122",
-                         "ReleaseDate":  "2026-11-27",
+                         "BuildNumber":  "Series 1 (v1.1.22)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Administrator Service Installer, Shared Config Sync \u0026 Single-Instance Login Screen Streaming",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.22/Haiz.UniversalInstaller.exe",
@@ -985,8 +922,7 @@
                      },
                      {
                          "Version":  "1.1.21",
-                         "BuildNumber":  "2026.11.27.1121",
-                         "ReleaseDate":  "2026-11-27",
+                         "BuildNumber":  "Series 1 (v1.1.21)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "RDP-Close / Boot / Sign-Out Live Login Screen Fix, Mouse Pointer \u0026 Interactive Disk Health",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.21/Haiz.UniversalInstaller.exe",
@@ -997,8 +933,7 @@
                      },
                      {
                          "Version":  "1.1.20",
-                         "BuildNumber":  "2026.11.27.1120",
-                         "ReleaseDate":  "2026-11-27",
+                         "BuildNumber":  "Series 1 (v1.1.20)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Continuous Lock/Login Screen Live Streaming \u0026 Haiz File Recovery (0-100% Sector Engine)",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.20/Haiz.UniversalInstaller.exe",
@@ -1009,8 +944,7 @@
                      },
                      {
                          "Version":  "1.1.19",
-                         "BuildNumber":  "2026.11.27.1119",
-                         "ReleaseDate":  "2026-11-27",
+                         "BuildNumber":  "Series 1 (v1.1.19)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "HAIZ Cyber-Eye Brand Logo, Interactive Remote Login, Connect/Disconnect, Live USB, Login History \u0026 Disk Sentinel",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.19/Haiz.UniversalInstaller.exe",
@@ -1021,8 +955,7 @@
                      },
                      {
                          "Version":  "1.1.18",
-                         "BuildNumber":  "2026.11.26.1118",
-                         "ReleaseDate":  "2026-11-26",
+                         "BuildNumber":  "Series 1 (v1.1.18)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.18: Clean Non-UAC Installer, Multi-Session \u0026 RDP-Minimize Live Compositor, Ctrl+Alt+Del Viewer Action \u0026 Clean Brand Title",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.18/Haiz.UniversalInstaller.exe",
@@ -1033,8 +966,7 @@
                      },
                      {
                          "Version":  "1.1.17",
-                         "BuildNumber":  "2026.11.26.1117",
-                         "ReleaseDate":  "2026-11-26",
+                         "BuildNumber":  "Series 1 (v1.1.17)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.17: Instant Maximized Launch, Smart From-To IP Scanner with Column Checkboxes \u0026 Haiz Client Detection, Studio Viewer + Live Mic Audio \u0026 Guaranteed Power Tools",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.17/Haiz.UniversalInstaller.exe",
@@ -1045,8 +977,7 @@
                      },
                      {
                          "Version":  "1.1.16",
-                         "BuildNumber":  "2026.11.26.1116",
-                         "ReleaseDate":  "2026-11-26",
+                         "BuildNumber":  "Series 1 (v1.1.16)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.16: Studio Advance IP Scanner Tab, HaizAV Self-False-Positive Immunity \u0026 Clean Green/Red Unchecked Workstation Directory",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.16/Haiz.UniversalInstaller.exe",
@@ -1057,8 +988,7 @@
                      },
                      {
                          "Version":  "1.1.15",
-                         "BuildNumber":  "2026.11.26.1115",
-                         "ReleaseDate":  "2026-11-26",
+                         "BuildNumber":  "Series 1 (v1.1.15)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.15: Top Studio Nav Bar, 26 Workstation Tools, Zero-Touch Auto Client Binary Sync, Green/Red Status \u0026 Studio Bento Security Suite",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.15/Haiz.UniversalInstaller.exe",
@@ -1069,8 +999,7 @@
                      },
                      {
                          "Version":  "1.1.14",
-                         "BuildNumber":  "2026.11.26.1114",
-                         "ReleaseDate":  "2026-11-26",
+                         "BuildNumber":  "Series 1 (v1.1.14)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "100% Original Haiz Studio Bento Console Redesign (Clean Ice-Blue \u0026 White Hybrid Dual-Rail, KPI Cards, CPU/RAM Mini-Bars \u0026 Floating Action Dock)",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.14/Haiz.UniversalInstaller.exe",
@@ -1081,8 +1010,7 @@
                      },
                      {
                          "Version":  "1.1.13",
-                         "BuildNumber":  "2026.11.26.1113",
-                         "ReleaseDate":  "2026-11-26",
+                         "BuildNumber":  "Series 1 (v1.1.13)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Light-Blue Security Suite Redesign, HaizVPN Encrypted Tunnel (C# + Rust) \u0026 System Ad/Pop-Up Blocker",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.13/Haiz.UniversalInstaller.exe",
@@ -1093,8 +1021,7 @@
                      },
                      {
                          "Version":  "1.1.12",
-                         "BuildNumber":  "2026.11.26.1112",
-                         "ReleaseDate":  "2026-11-26",
+                         "BuildNumber":  "Series 1 (v1.1.12)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "HaizAV Deep Multi-Format Signature, Document/PDF/Mail Exploit \u0026 Recursive Container Security Engine",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.12/Haiz.UniversalInstaller.exe",
@@ -1105,8 +1032,7 @@
                      },
                      {
                          "Version":  "1.1.11",
-                         "BuildNumber":  "2026.11.25.1111",
-                         "ReleaseDate":  "2026-11-25",
+                         "BuildNumber":  "Series 1 (v1.1.11)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.11 Rename Sync \u0026 Deduplication, Zero-Flicker Security UI, Live Audio Fix, Dedicated Network Scan Tab \u0026 Multi-OS Installer",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.11/Haiz.UniversalInstaller.exe",
@@ -1117,8 +1043,7 @@
                      },
                      {
                          "Version":  "1.1.10",
-                         "BuildNumber":  "2026.11.25.1110",
-                         "ReleaseDate":  "2026-11-25",
+                         "BuildNumber":  "Series 1 (v1.1.10)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.10 K7 Firewall Console \u0026 Spread-Source Tracer, IPv6 Dual-Stack, USB Serial Allowlist, Mandatory Reply, Hardware Serials, Clipboard File Push \u0026 AV Password Lock",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.10/Haiz.UniversalInstaller.exe",
@@ -1129,8 +1054,7 @@
                      },
                      {
                          "Version":  "1.1.9",
-                         "BuildNumber":  "2026.11.25.119",
-                         "ReleaseDate":  "2026-11-25",
+                         "BuildNumber":  "Series 1 (v1.1.9)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.9 Single-Instance Bring-To-Front Server, Compact Bar \u0026 Stylish Tiles + Enterprise Smart AV (WinVerifyTrust, AMSI, ProcessTree, YARA, LocalSystem ServiceGuard \u0026 Cloud VT/MB)",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.9/Haiz.UniversalInstaller.exe",
@@ -1141,8 +1065,7 @@
                      },
                      {
                          "Version":  "1.1.8",
-                         "BuildNumber":  "2026.11.25.118",
-                         "ReleaseDate":  "2026-11-25",
+                         "BuildNumber":  "Series 1 (v1.1.8)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.8 Live 60 FPS Video + WASAPI Client Audio, Clean Agent Installer, Stylish Security Cards \u0026 Vault, Network/Firewall Shield, Scheduler, Anti-Regen \u0026 Temp Pause",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.8/Haiz.UniversalInstaller.exe",
@@ -1153,8 +1076,7 @@
                      },
                      {
                          "Version":  "1.1.7",
-                         "BuildNumber":  "2026.11.25.117",
-                         "ReleaseDate":  "2026-11-25",
+                         "BuildNumber":  "Series 1 (v1.1.7)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.7 Crystal-Clear Native 1:1 Remote Screen, Lossless PNG Mode, HighQualityBicubic/NearestNeighbor Canvas \u0026 Instant 30ms Input-Wake Sync",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.7/Haiz.UniversalInstaller.exe",
@@ -1165,8 +1087,7 @@
                      },
                      {
                          "Version":  "1.1.6",
-                         "BuildNumber":  "2026.11.25.116",
-                         "ReleaseDate":  "2026-11-25",
+                         "BuildNumber":  "Series 1 (v1.1.6)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "v1.1.6 Multi-Signal PE Forensics, Recoverable Vault, MalwareBazaar Feed, Multi-User Sessions \u0026 Password Lock",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.6/Haiz.UniversalInstaller.exe",
@@ -1177,8 +1098,7 @@
                      },
                      {
                          "Version":  "1.1.5",
-                         "BuildNumber":  "2026.11.24.115",
-                         "ReleaseDate":  "2026-11-24",
+                         "BuildNumber":  "Series 1 (v1.1.5)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Self-Contained Runtime, SHIELD Antivirus Overview, Subnet Mask \u0026 Multi-Port Sync",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.5/Haiz.UniversalInstaller.exe",
@@ -1189,8 +1109,7 @@
                      },
                      {
                          "Version":  "1.1.4",
-                         "BuildNumber":  "2026.11.24.114",
-                         "ReleaseDate":  "2026-11-24",
+                         "BuildNumber":  "Series 1 (v1.1.4)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Dark Haiz Security Desktop App, Anti-Ransomware \u0026 Agent Scan Auth",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.4/Haiz.UniversalInstaller.exe",
@@ -1201,8 +1120,7 @@
                      },
                      {
                          "Version":  "1.1.3",
-                         "BuildNumber":  "2026.11.24.113",
-                         "ReleaseDate":  "2026-11-24",
+                         "BuildNumber":  "Series 1 (v1.1.3)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Haiz Security — Pure C# End-to-End Endpoint Threat Monitor",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.3/Haiz.UniversalInstaller.exe",
@@ -1213,8 +1131,7 @@
                      },
                      {
                          "Version":  "1.1.2",
-                         "BuildNumber":  "2026.11.24.112",
-                         "ReleaseDate":  "2026-11-24",
+                         "BuildNumber":  "Series 1 (v1.1.2)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Custom Groups Only \u0026 Clean Filter Views",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.2/Haiz.UniversalInstaller.exe",
@@ -1225,8 +1142,7 @@
                      },
                      {
                          "Version":  "1.1.1",
-                         "BuildNumber":  "2026.11.24.111",
-                         "ReleaseDate":  "2026-11-24",
+                         "BuildNumber":  "Series 1 (v1.1.1)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "3-RadioButton Filter, Real Hardware/App/Web Enforcement \u0026 Webcam Viewer",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.1/Haiz.UniversalInstaller.exe",
@@ -1237,8 +1153,7 @@
                      },
                      {
                          "Version":  "1.1.0",
-                         "BuildNumber":  "2026.11.24.110",
-                         "ReleaseDate":  "2026-11-24",
+                         "BuildNumber":  "Series 1 (v1.1.0)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Classic 5-Step Setup Wizard, GitHub Release Catalog \u0026 Full System Telemetry",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/updates/releases/v1.1.0/Haiz.UniversalInstaller.exe",
@@ -1254,8 +1169,7 @@
                      },
                      {
                          "Version":  "1.0.0",
-                         "BuildNumber":  "2026.11.23.100",
-                         "ReleaseDate":  "2026-11-23",
+                         "BuildNumber":  "Series 1 (v1.0.0)",
                          "Channel":  "Enterprise Stable",
                          "Title":  "Initial Pure C# WinForms Monitoring Suite",
                          "PackageUrl":  "https://github.com/advsajumon/Haiz/raw/main/dist/Haiz.UniversalInstaller.exe",
